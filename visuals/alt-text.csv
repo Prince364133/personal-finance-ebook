@@ -1,0 +1,29 @@
+svg_file,chapter_placement,alt_text
+v01-loan-loop.svg,Front Matter / Day 01,Circular 5-node Loan Loop diagram marking Days 10-13 intervention point.
+v02-money-flow-map.svg,Front Matter / Day 05 / Day 08,"4-lane money-flow split routing ₹65,000 pay cleanly."
+v03-money-laser-funnel.svg,Front Matter / Day 23,Prism funnel focusing scattered leaks onto Priority Debt #1.
+v04-emi-burden-gauge.svg,Day 04,Segmented 0-100% DRR stress meter marking Rohan 13.5% and Deepak 53.8%.
+v05-debt-stack-bars.svg,Day 02 / Day 16,"Balance vs APR comparison bars across Ananya's ₹5,45,000 debt stack."
+v06-money-leak-waterfall.svg,Day 07 / Day 14 / Day 22,"Cash waterfall deducting essentials, EMIs, and buffer from ₹85,000 pay."
+v07-leak-categories-grid.svg,Day 06 / Day 12,8-tile Indian UPI and lifestyle leak scanner grid.
+v08-subscription-audit-cards.svg,Day 09,"Keep, Pause, and Cancel triad decision cards for recurring auto-debits."
+v09-spending-trigger-loop.svg,Day 10 / Day 25,"5-step circuit breaker (Stop, Name, Check, Choose, Act)."
+v10-14-day-challenge-grid.svg,Day 10,14-day no-emotional-borrowing grid with check-off and ₹ saved fields.
+v11-emi-calendar-layout.svg,Day 11,Monthly calendar aligning salary credit dates and EMI NACH debits.
+v12-emergency-buffer-ladder.svg,Day 13,3-rung staged emergency reserve ladder starting with ₹10k-15k mini-buffer.
+v13-loan-type-matrix.svg,Day 15,7-row comparison matrix across Indian loan classes by rate band and priority.
+v14-next-rupee-decision-tree.svg,Day 18,4-gate priority decision tree protecting essentials and minimums before debt attack.
+v15-snowball-vs-avalanche-curves.svg,Day 17,"Avalanche vs Snowball verified comparison on Ananya's ₹5,45,000 debt."
+v16-amortisation-split-bars.svg,Day 03 / Day 21,Interest vs Principal share bars over 18 years of an illustrative ₹25L home loan.
+v17-prepayment-tenure-vs-emi.svg,Day 19,"Tenure Reduction vs EMI Reduction bar comparison saving ₹6,36,376 vs ₹1,96,743."
+v18-minimum-due-trap-chart.svg,Day 03,"Credit card 5% Minimum Due trap (338 mo) vs fixed ₹7,000/mo payoff (25 mo)."
+v19-lender-escalation-ladder.svg,Day 20,4-step Indian grievance ladder culminating at RB-IOS 14448 and NALSA 15100.
+v20-consolidation-checkpoint.svg,Day 20,Balanced checkpoint contrasting genuine APR drop vs longer-tenure cost traps.
+v21-credit-report-anatomy.svg,Day 26,Four sections of an Indian CIC credit report plus ₹100/day error compensation right.
+v22-emergency-playbook-flow.svg,Day 27,Contingency playbook for sudden layoffs and hospital emergencies.
+v23-day1-vs-day30-meter.svg,Day 28,Before-and-after verification meter for Day 1 vs Day 30 metrics.
+v24-90-day-roadmap-columns.svg,Day 29,Three-month execution swimlane covering Days 31-120.
+v25-weekly-money-meeting-card.svg,Day 30,15-minute Sunday money-meeting four-box ritual card.
+v26-after-last-emi-redirect.svg,Bonus Chapter,Post-debt cash redirection splitting freed EMI 70% goals / 30% lifestyle.
+v27-business-cash-cycle.svg,Day 24,Two-account firewall separating MSME/freelance cash flow from household budget.
+v28-day-header-progress-system.svg,Global Header,Day header bar with 30-dot visual milestone progress indicator.

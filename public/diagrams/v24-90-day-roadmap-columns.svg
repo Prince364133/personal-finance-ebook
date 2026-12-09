@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 214" width="100%" role="img" aria-label="V-24 Three-Month 90-Day Execution Roadmap">
+  <title>V-24 Three-Month 90-Day Execution Roadmap</title>
+  <desc>Three-column 90-day action calendar spanning Months 2, 3, and 4 with monthly review checkpoints.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="214" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">YOUR 90-DAY REPAYMENT EXECUTION ROADMAP (Days 31–120)</text>
+  <text x="360" y="42" text-anchor="middle" font-size="9.5" class="sub">Sustains automaticity across the real 18–254 day habit curve (Lally et al., 2010)</text>
+    <rect x="24" y="54" width="216" height="146" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.5"/>
+  <text x="36" y="76" font-size="10.5" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">DAYS 31–60 (MONTH 2)</text>
+  <text x="36" y="104" font-size="9.2" class="label">1. Payday + 2d transfer to Target #1</text>
+  <text x="36" y="128" font-size="9.2" class="label">2. Check Day 26 Bureau Dispute (30d)</text>
+  <text x="36" y="152" font-size="9.2" class="label">3. Confirm zero zombie auto-debits</text>
+  <text x="36" y="182" font-size="9.2" class="mono" fill="#252126">Review Date: ___/___/202_</text>  <rect x="252" y="54" width="216" height="146" rx="6" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <text x="264" y="76" font-size="10.5" font-family="Manrope,sans-serif" font-weight="800" fill="#92400E">DAYS 61–90 (MONTH 3)</text>
+  <text x="264" y="104" font-size="9.2" class="label">1. Repeat Target #1 attack transfer</text>
+  <text x="264" y="128" font-size="9.2" class="label">2. Fund / confirm Stage-1 Buffer</text>
+  <text x="264" y="152" font-size="9.2" class="label">3. Run mid-quarter KFS prepay check</text>
+  <text x="264" y="182" font-size="9.2" class="mono" fill="#252126">Review Date: ___/___/202_</text>  <rect x="480" y="54" width="216" height="146" rx="6" fill="#ECFDF3" stroke="#166534" stroke-width="1.5"/>
+  <text x="492" y="76" font-size="10.5" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">DAYS 91–120 (MONTH 4)</text>
+  <text x="492" y="104" font-size="9.2" class="label">1. Review +Income booster execution</text>
+  <text x="492" y="128" font-size="9.2" class="label">2. Rollover EMI if Target #1 exits</text>
+  <text x="492" y="152" font-size="9.2" class="label">3. Set next 90-day transfer plan</text>
+  <text x="492" y="182" font-size="9.2" class="mono" fill="#252126">Review Date: ___/___/202_</text>
+
+</svg>

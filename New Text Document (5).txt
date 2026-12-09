@@ -1,0 +1,83 @@
+THIR30 — Master Plan: Website, Psychology and Book Index
+Break the Debt Cycle · 30 days. 30 actions. One smarter repayment plan. · ₹199 digital workbook
+Note on research
+This plan consolidates the two attached research and blueprint documents. Before the book goes on sale, verify these claims against the original sources: the RBI 50%-of-income rule of thumb, the 2026 Integrated Ombudsman Scheme details, the prepayment-charge scope from 1 January 2026, and the 30-day document-release rule after full repayment. The US NEFE stress statistic (55%) should not appear anywhere on the Indian site.
+1. The one decision that affects everything
+Don't sell "get loan-free in 30 days." A ₹25 lakh home loan can't disappear in a month, and the promise would cost trust, refunds and possibly ad-compliance trouble.
+Promise: In 30 days you'll know exactly what you owe, where your money leaks, what to pay first, and have a 90-day repayment plan.
+That promise still feels powerful, and the reader can verify they achieved it by Day 30.
+2. Psychology of the site
+A visitor in debt arrives with three feelings: shame, overload and distrust. The site answers them in this order:
+1.  "This is about me": recognise their exact situation (the salary that vanishes, EMIs piling up).
+2.  "I'm not being judged": calm, non-shaming tone.
+3.  "It's small enough to start": 15 minutes a day, one task, one result.
+4.  "This is real, not a gimmick": show actual worksheets, honest limits, no fake testimonials.
+5.  "₹199 is a no-brainer": compare it with one month of avoidable interest or one subscription leak.
+3. Website, section by section
+1.  Hero. Headline: Your loans shouldn't control your life. Subline: 30 days. 30 actions. One smarter repayment plan. Price ₹199, a "Get my 30-day plan" button, and a small line: "Digital PDF · instant download".
+2.  Problem mirror. Does your salary disappear before the month ends? Five relatable lines about multiple EMIs, not knowing the real interest, and borrowing to repay. End with: You don't need another month of guessing. You need a system.
+3.  The loan loop. A 2D loop diagram: expense, no cash, new loan, bigger EMI, less cash, repeat. Caption: The loop isn't a character flaw. It's a system, and systems can be redesigned.
+4.  The MONEY LASER method. Scattered money gives scattered results; focused money gives progress. Five stages: Discover, Control, Strategise, Execute, Stay consistent.
+5.  What's inside. A 4-week path (7, 7, 7 and 9 days) with sample worksheet previews.
+6.  The toolkit. Preview cards for the debt tracker, EMI calendar, snowball vs avalanche sheet, budget planner, leak detector, emergency buffer and 90-day roadmap.
+7.  The 14-day no-emotional-borrowing challenge. The signature hook, with its own block.
+8.  What you'll have on Day 30. Six outputs: debt dashboard, money map, leak report, repayment strategy, lender action log, 90-day roadmap.
+9.  Who it's for, and who it isn't. Be honest about limits. Readers with legal notices or severe arrears need professional help, and the book points them to it.
+10.  Offer. ₹199, the includes list and a sticky mobile buy button.
+11.  FAQ. "Will I be debt-free in 30 days?" gets an honest Not necessarily. Also cover home and car loans, no financial knowledge needed, and delivery.
+12.  Final CTA. Your next 30 days can be different. Start with one action today.
+Delivery flow: payment, then backend verification through a webhook (never a frontend redirect alone), then order confirmation, then a secure time-limited download link plus an email backup. Never put the PDF in a public folder.
+Design direction
+• Colours: crimson #A30F2D, action red #E63B50, blush #FFF2F3, ink #252126.
+• Fonts: Manrope for headlines, Inter for body, IBM Plex Mono for calculations.
+• Visuals: 2D flat diagrams, big numeric callouts, progress bars, and a digital-book mockup rather than a fake hardcover.
+4. Book structure (final index)
+Front matter: Welcome · What this can and can't do · How to use it · Psychology of the loan loop · The MONEY LASER system · Starting scorecard
+Week 1 – Financial truth
+• Day 01: Face the Numbers
+• Day 02: The Total Debt Reality
+• Day 03: Understand the Cost of Borrowing
+• Day 04: Your EMI Burden Score
+• Day 05: Follow the Money
+• Day 06: Find Your Money Leaks
+• Day 07: The Financial X-Ray
+Week 2 – Money reset
+• Day 08: Give Every Rupee a Job
+• Day 09: The Subscription Kill Switch
+• Day 10: The 14-Day No-Emotional-Borrowing Challenge
+• Day 11: Your EMI Protection Calendar
+• Day 12: The Lifestyle Leak Detector
+• Day 13: Build Your Emergency Buffer
+• Day 14: Your New Monthly Cash Flow
+Week 3 – Repayment engine
+• Day 15: Understand Your Loan Types
+• Day 16: The Avalanche Attack
+• Day 17: The Snowball Momentum Method
+• Day 18: Choose Your Money Laser Strategy
+• Day 19: The Prepayment Intelligence Guide
+• Day 20: Talk to Your Lender
+• Day 21: Your Debt-Free Timeline
+Week 4 – Execution
+• Day 22: Find Your Repayment Surplus
+• Day 23: Increase Your Money Power
+• Day 24: Business and Irregular Income Control
+• Day 25: The New Loan Prevention Protocol
+• Day 26: Your Credit Report Health Check
+• Day 27: The Financial Emergency Playbook
+• Day 28: Your 30-Day Results Audit
+• Day 29: Your Next 90-Day Money Mission
+• Day 30: Your Debt-Free Operating System
+Toolkit: Loan inventory · Budget planner · Leak audit · EMI calendar · Snowball vs avalanche · Prepayment comparison · Lender scripts · Credit report checklist · Emergency tracker · Progress tracker · 90-day calendar · Commitment page · Indian resources · Disclaimer
+Bonus chapter: After the last EMI. Closure documents, credit report check, and not letting the EMI money turn into lifestyle spending.
+5. Daily chapter template (identical every day)
+Lesson, visual, today's mission, worksheet, one measurable result, one reflection question. Every day ends with a real number the reader writes down, not a tick box.
+6. Rules that protect the reader and you
+• Never advise skipping instalments or ignoring lenders.
+• Never say settlement equals repayment.
+• Never promise credit-score gains.
+• Never say consolidation is always good.
+• Never give the same advice for a credit card, a home loan and a business loan.
+• No fake testimonials.
+• Get the manuscript reviewed by an Indian finance professional and a legal reviewer before launch.
+7. Next step
+Write Days 1–7 in full first, with worked examples in ₹, formulas, worksheets and visual instructions. Test the teaching style with 10–15 target readers before writing the other 23 days.

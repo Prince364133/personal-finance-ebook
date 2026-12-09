@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 204" width="100%" role="img" aria-label="V-23 Day 01 vs Day 30 Progress Meter">
+  <title>V-23 Day 01 vs Day 30 Progress Meter</title>
+  <desc>Four-row comparison bars measuring visibility, stopped monthly leaks, emergency mini-buffer, and locked repayment target.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="204" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="14" class="title">DAY 01 vs. DAY 30 VERIFICATION METER</text>
+    <text x="26" y="74" font-size="10" class="label">Financial Visibility Score</text>
+  <rect x="210" y="58" width="210" height="24" rx="4" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1"/>
+  <text x="220" y="74" font-size="9" class="mono" fill="#A30F2D">Day 01: Fog / Guesses</text>
+  <rect x="434" y="58" width="256" height="24" rx="4" fill="#ECFDF3" stroke="#166534" stroke-width="1.2"/>
+  <text x="444" y="74" font-size="9" class="mono" fill="#166534">Day 30: 100% Mapped (Day 07 + 28)</text>  <text x="26" y="108" font-size="10" class="label">Recurring Leaks Stopped</text>
+  <rect x="210" y="92" width="210" height="24" rx="4" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1"/>
+  <text x="220" y="108" font-size="9" class="mono" fill="#A30F2D">Day 01: ₹0/mo Trimmed</text>
+  <rect x="434" y="92" width="256" height="24" rx="4" fill="#ECFDF3" stroke="#166534" stroke-width="1.2"/>
+  <text x="444" y="108" font-size="9" class="mono" fill="#166534">Day 30: ₹_____/mo Freed</text>  <text x="26" y="142" font-size="10" class="label">Emergency Mini-Buffer</text>
+  <rect x="210" y="126" width="210" height="24" rx="4" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1"/>
+  <text x="220" y="142" font-size="9" class="mono" fill="#A30F2D">Day 01: ₹0 Protected</text>
+  <rect x="434" y="126" width="256" height="24" rx="4" fill="#ECFDF3" stroke="#166534" stroke-width="1.2"/>
+  <text x="444" y="142" font-size="9" class="mono" fill="#166534">Day 30: ₹_____ Reserved</text>  <text x="26" y="176" font-size="10" class="label">Repayment Priority Rule</text>
+  <rect x="210" y="160" width="210" height="24" rx="4" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1"/>
+  <text x="220" y="176" font-size="9" class="mono" fill="#A30F2D">Day 01: Scattered Payments</text>
+  <rect x="434" y="160" width="256" height="24" rx="4" fill="#ECFDF3" stroke="#166534" stroke-width="1.2"/>
+  <text x="444" y="176" font-size="9" class="mono" fill="#166534">Day 30: Target #1 + Rollover Locked</text>
+
+</svg>

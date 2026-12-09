@@ -1,0 +1,296 @@
+{
+  "personas": [
+    {
+      "id": "P-1",
+      "name": "Rohan",
+      "age": 29,
+      "city": "Pune",
+      "role": "IT Analyst",
+      "net_monthly_income": 65000,
+      "essentials": 24000,
+      "obligatory_other": 3000,
+      "buffer_allocation": 3000,
+      "living_cap": 2500,
+      "monthly_leaks": [1800, 1299, 1400, 950],
+      "debts": [
+        {
+          "name": "Credit Card Revolver",
+          "category": "credit_card",
+          "principal": 110000,
+          "annual_rate_pct": 39.6,
+          "monthly_due": 5500,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 24
+        },
+        {
+          "name": "Shopping App BNPL",
+          "category": "consumer_bnpl",
+          "principal": 18000,
+          "annual_rate_pct": 24.0,
+          "monthly_due": 3250,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 6
+        }
+      ]
+    },
+    {
+      "id": "P-2",
+      "name": "Ananya",
+      "age": 33,
+      "city": "Bengaluru",
+      "role": "Marketing Lead",
+      "net_monthly_income": 85000,
+      "essentials": 33000,
+      "obligatory_other": 4000,
+      "buffer_allocation": 4000,
+      "living_cap": 3000,
+      "monthly_leaks": [2200, 1500, 1800, 650],
+      "debts": [
+        {
+          "name": "Personal Loan B (Credit Line)",
+          "category": "personal_loan",
+          "principal": 45000,
+          "annual_rate_pct": 14.0,
+          "monthly_due": 2800,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 18
+        },
+        {
+          "name": "Personal Loan A (App Loan)",
+          "category": "personal_loan",
+          "principal": 180000,
+          "annual_rate_pct": 18.0,
+          "monthly_due": 6490,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 36
+        },
+        {
+          "name": "Personal Loan C (Bank PL)",
+          "category": "personal_loan",
+          "principal": 320000,
+          "annual_rate_pct": 13.5,
+          "monthly_due": 8650,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 48
+        }
+      ]
+    },
+    {
+      "id": "P-3",
+      "name": "Vikram & Priya",
+      "age": 38,
+      "city": "Ahmedabad",
+      "role": "Salaried Couple",
+      "net_monthly_income": 140000,
+      "essentials": 52000,
+      "obligatory_other": 12000,
+      "buffer_allocation": 8000,
+      "living_cap": 6000,
+      "monthly_leaks": [2800, 1600, 2100],
+      "debts": [
+        {
+          "name": "Floating Home Loan",
+          "category": "home_loan",
+          "principal": 2500000,
+          "annual_rate_pct": 8.75,
+          "monthly_due": 23000,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": true,
+          "is_floating_rate": true,
+          "remaining_months": 216
+        },
+        {
+          "name": "Home Renovation Top-Up",
+          "category": "personal_loan",
+          "principal": 150000,
+          "annual_rate_pct": 11.5,
+          "monthly_due": 4950,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": true,
+          "remaining_months": 36
+        }
+      ]
+    },
+    {
+      "id": "P-4",
+      "name": "Karthik",
+      "age": 31,
+      "city": "Chennai",
+      "role": "Logistics Supervisor",
+      "net_monthly_income": 52000,
+      "essentials": 22000,
+      "obligatory_other": 2000,
+      "buffer_allocation": 2000,
+      "living_cap": 1500,
+      "monthly_leaks": [1100, 900, 800],
+      "debts": [
+        {
+          "name": "Car Loan (9.5% Flat Quoted)",
+          "category": "vehicle_loan",
+          "principal": 420000,
+          "annual_rate_pct": 16.8,
+          "monthly_due": 12075,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 48
+        },
+        {
+          "name": "Appliance Zero-Interest EMI",
+          "category": "consumer_durable",
+          "principal": 32000,
+          "annual_rate_pct": 0.0,
+          "monthly_due": 4000,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 8
+        }
+      ]
+    },
+    {
+      "id": "P-5",
+      "name": "Neha",
+      "age": 27,
+      "city": "Mumbai",
+      "role": "Freelance UX Designer (Variable Income)",
+      "net_monthly_income": 55000,
+      "essentials": 26000,
+      "obligatory_other": 6000,
+      "buffer_allocation": 5000,
+      "living_cap": 2000,
+      "monthly_leaks": [1600, 1400],
+      "debts": [
+        {
+          "name": "Education Loan",
+          "category": "education_loan",
+          "principal": 350000,
+          "annual_rate_pct": 10.5,
+          "monthly_due": 7525,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": true,
+          "remaining_months": 60
+        },
+        {
+          "name": "Credit Card Balance",
+          "category": "credit_card",
+          "principal": 60000,
+          "annual_rate_pct": 38.0,
+          "monthly_due": 3000,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 24
+        }
+      ]
+    },
+    {
+      "id": "P-6",
+      "name": "Suresh",
+      "age": 41,
+      "city": "Surat",
+      "role": "Textile Trader (MSME)",
+      "net_monthly_income": 110000,
+      "essentials": 42000,
+      "obligatory_other": 14000,
+      "buffer_allocation": 6000,
+      "living_cap": 3000,
+      "monthly_leaks": [3200, 1800],
+      "debts": [
+        {
+          "name": "Working Capital Overdraft",
+          "category": "business_od",
+          "principal": 400000,
+          "annual_rate_pct": 12.25,
+          "monthly_due": 11000,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": true,
+          "is_floating_rate": true,
+          "remaining_months": 48
+        },
+        {
+          "name": "Machinery Term Loan (MSE)",
+          "category": "business_term",
+          "principal": 650000,
+          "annual_rate_pct": 11.25,
+          "monthly_due": 16850,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": true,
+          "is_floating_rate": true,
+          "remaining_months": 48
+        }
+      ]
+    },
+    {
+      "id": "P-7",
+      "name": "Deepak",
+      "age": 36,
+      "city": "Jaipur",
+      "role": "Sales Executive (In Arrears — Triage Case)",
+      "net_monthly_income": 42000,
+      "essentials": 23000,
+      "obligatory_other": 2000,
+      "buffer_allocation": 0,
+      "living_cap": 0,
+      "monthly_leaks": [950, 750],
+      "debts": [
+        {
+          "name": "Personal Loan 1 (45d Overdue)",
+          "category": "personal_loan",
+          "principal": 195000,
+          "annual_rate_pct": 17.5,
+          "monthly_due": 8900,
+          "overdue_arrears": 14800,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 36
+        },
+        {
+          "name": "Personal Loan 2",
+          "category": "personal_loan",
+          "principal": 120000,
+          "annual_rate_pct": 19.0,
+          "monthly_due": 6100,
+          "overdue_arrears": 4800,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 36
+        },
+        {
+          "name": "Credit Card 1 (Overdue)",
+          "category": "credit_card",
+          "principal": 75000,
+          "annual_rate_pct": 42.0,
+          "monthly_due": 5000,
+          "overdue_arrears": 8400,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 24
+        },
+        {
+          "name": "Credit Card 2",
+          "category": "credit_card",
+          "principal": 48000,
+          "annual_rate_pct": 40.0,
+          "monthly_due": 2600,
+          "overdue_arrears": 0,
+          "sanction_after_jan_2026": false,
+          "is_floating_rate": false,
+          "remaining_months": 24
+        }
+      ]
+    }
+  ]
+}

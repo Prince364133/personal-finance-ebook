@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 174" width="100%" role="img" aria-label="V-09 Five-Step Impulse Pause Sequence">
+  <title>V-09 Five-Step Impulse Pause Sequence</title>
+  <desc>Five horizontal boxes showing Stop, Name, Check, Choose, and Act to break emotional borrowing.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="174" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="14" class="title">THE 5-STEP IMPULSE-BORROWING CIRCUIT BREAKER</text>
+  <text x="360" y="45" text-anchor="middle" font-size="9.5" class="sub">Implementation Intention: &quot;IF I feel an urge for non-essential credit, THEN I run Steps 1–5.&quot;</text>
+    <rect x="18" y="62" width="124" height="90" rx="6" fill="#A30F2D" stroke="#252126" stroke-width="1.5"/>
+  <text x="80" y="86" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#FFFFFF">1. STOP</text>
+  <text x="80" y="110" text-anchor="middle" font-size="9.5" class="sub" style="fill:#FFF2F3;">24h (&lt;₹2k) pause</text>
+  <text x="80" y="126" text-anchor="middle" font-size="9.5" class="sub" style="fill:#FFF2F3;">72h (&gt;=₹2k) wait</text>  <text x="150" y="110" text-anchor="middle" font-size="14" class="mono" fill="#A30F2D">→</text>  <rect x="158" y="62" width="124" height="90" rx="6" fill="#FFF2F3" stroke="#252126" stroke-width="1.5"/>
+  <text x="220" y="86" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">2. NAME</text>
+  <text x="220" y="110" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">Stress, fatigue,</text>
+  <text x="220" y="126" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">or FOMO trigger</text>  <text x="290" y="110" text-anchor="middle" font-size="14" class="mono" fill="#A30F2D">→</text>  <rect x="298" y="62" width="124" height="90" rx="6" fill="#FFF2F3" stroke="#252126" stroke-width="1.5"/>
+  <text x="360" y="86" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">3. CHECK</text>
+  <text x="360" y="110" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">Does it delay</text>
+  <text x="360" y="126" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">Target #1 exit?</text>  <text x="430" y="110" text-anchor="middle" font-size="14" class="mono" fill="#A30F2D">→</text>  <rect x="438" y="62" width="124" height="90" rx="6" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <text x="500" y="86" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#92400E">4. CHOOSE</text>
+  <text x="500" y="110" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">True essential vs</text>
+  <text x="500" y="126" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">reducible want</text>  <text x="570" y="110" text-anchor="middle" font-size="14" class="mono" fill="#A30F2D">→</text>  <rect x="578" y="62" width="124" height="90" rx="6" fill="#ECFDF3" stroke="#166534" stroke-width="1.5"/>
+  <text x="640" y="86" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">5. ACT</text>
+  <text x="640" y="110" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">Route skipped ₹</text>
+  <text x="640" y="126" text-anchor="middle" font-size="9.5" class="sub" style="fill:#554F57;">to Buffer / Loan</text>
+
+</svg>

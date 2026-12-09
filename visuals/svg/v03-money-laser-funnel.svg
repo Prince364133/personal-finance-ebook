@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="100%" role="img" aria-label="V-03 The MONEY LASER System Funnel">
+  <title>V-03 The MONEY LASER System Funnel</title>
+  <desc>Prism diagram converging scattered spending leaks and spread-out debt payments through five focused stages onto Priority Target Debt #1.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="232" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="14" class="title">THE MONEY LASER SYSTEM — Focus Beats Scattered Payments</text>
+  <!-- Scattered inputs -->
+  <rect x="22" y="64" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <text x="102" y="84" text-anchor="middle" font-size="9.5" class="sub">Unaligned Extra EMI Spreads</text>
+  <rect x="22" y="114" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <text x="102" y="134" text-anchor="middle" font-size="9.5" class="sub">Silent UPI &amp; OTT Leaks</text>
+  <rect x="22" y="164" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <text x="102" y="184" text-anchor="middle" font-size="9.5" class="sub">Emotional Late-Night Buys</text>
+
+  <!-- Converging lines -->
+  <line x1="182" y1="80" x2="232" y2="122" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="182" y1="130" x2="232" y2="130" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="182" y1="180" x2="232" y2="138" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Focusing Prism -->
+  <polygon points="232,58 432,86 432,174 232,202" fill="#A30F2D" stroke="#252126" stroke-width="1.5"/>
+  <text x="332" y="106" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#FFFFFF">5-STAGE LASER ENGINE</text>
+  <text x="332" y="125" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">1. DISCOVER · 2. CONTROL</text>
+  <text x="332" y="141" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">3. STRATEGISE · 4. EXECUTE</text>
+  <text x="332" y="157" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">5. STAY CONSISTENT</text>
+
+  <!-- Laser Beam Output -->
+  <rect x="432" y="114" width="54" height="32" fill="#E63B50"/>
+  <polygon points="486,105 508,130 486,155" fill="#E63B50"/>
+  <rect x="514" y="84" width="184" height="92" rx="8" fill="#ECFDF3" stroke="#166534" stroke-width="1.8"/>
+  <text x="606" y="110" text-anchor="middle" font-size="10.5" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">TARGET #1 DEBT</text>
+  <text x="606" y="129" text-anchor="middle" font-size="9.5" class="label">Minimums Paid Everywhere</text>
+  <text x="606" y="147" text-anchor="middle" font-size="9.5" class="mono" fill="#166534">+100% Surplus Focused</text>
+  <text x="606" y="164" text-anchor="middle" font-size="8.8" class="sub">Zero balance-matching waste</text>
+
+</svg>

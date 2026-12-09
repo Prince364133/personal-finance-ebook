@@ -1,0 +1,491 @@
+/* THIR30 A4 Paged Media Stylesheet (Print + Screen PDF) */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-size: 10pt;
+  line-height: 1.42;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 15mm 14mm 15mm 14mm;
+}
+
+@page :first {
+  margin: 14mm 16mm 14mm 16mm;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Manrope", "Inter", system-ui, sans-serif;
+  color: var(--ink-primary);
+  margin: 0;
+}
+
+.mono,
+.num,
+td.num,
+th.num,
+.formula-pill {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+.avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Cover & Title System */
+.cover-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 244mm;
+  padding: 11mm;
+  border: 2.5px solid var(--brand-crimson);
+  border-radius: 6px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF8F8 72%, #FFF2F3 100%);
+}
+
+.cover-kicker {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--brand-crimson);
+  color: #FFFFFF;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cover-title {
+  margin-top: 8mm;
+  font-size: 32pt;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+.cover-accent {
+  color: var(--brand-crimson);
+}
+
+.cover-sub {
+  margin-top: 4mm;
+  font-size: 13pt;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  max-width: 142mm;
+}
+
+/* Day Header Bar */
+.day-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8mm;
+  border-bottom: 2.5px solid var(--brand-crimson);
+  padding-bottom: 2.5mm;
+  margin-bottom: 3.5mm;
+}
+
+.day-eyebrow {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: var(--brand-crimson);
+  text-transform: uppercase;
+  margin-bottom: 1.5mm;
+}
+
+.day-title {
+  font-size: 20pt;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.day-hook {
+  margin: 1.5mm 0 0 0;
+  font-size: 10.5pt;
+  color: var(--ink-secondary);
+  font-style: italic;
+}
+
+.progress-dots {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.5mm;
+  shrink: 0;
+}
+
+.progress-dots-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.dot-strip {
+  display: grid;
+  grid-template-columns: repeat(15, 3.2mm);
+  gap: 1mm;
+}
+
+.dot {
+  width: 3mm;
+  height: 3mm;
+  border-radius: 50%;
+  border: 1px solid var(--border-rule);
+  background: #FFFFFF;
+}
+
+.dot.done {
+  background: var(--ink-primary);
+  border-color: var(--ink-primary);
+}
+
+.dot.current {
+  background: var(--brand-action-red);
+  border-color: var(--brand-crimson);
+}
+
+/* Numbered Block Titles */
+.block-section {
+  margin-bottom: 3.2mm;
+}
+
+.block-heading {
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  font-size: 11.2pt;
+  font-weight: 800;
+  color: var(--brand-crimson);
+  margin-bottom: 1.5mm;
+}
+
+.block-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 5.5mm;
+  height: 5.5mm;
+  border-radius: 3px;
+  background: var(--brand-crimson);
+  color: #FFFFFF;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+}
+
+.lesson-card {
+  padding: 3mm 4mm;
+  border-left: 3.5px solid var(--brand-crimson);
+  background: var(--surface-blush);
+  border-radius: 0 5px 5px 0;
+  font-size: 10pt;
+}
+
+.lesson-card p {
+  margin: 0 0 2.5mm 0;
+}
+
+.lesson-card p:last-child {
+  margin-bottom: 0;
+}
+
+.formula-pill {
+  display: inline-block;
+  margin-top: 2mm;
+  padding: 2mm 3mm;
+  background: #FFFFFF;
+  border: 1px solid var(--brand-crimson);
+  border-radius: 4px;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+/* Visual Frame */
+.visual-frame {
+  border: 1px solid var(--border-rule);
+  border-radius: 6px;
+  padding: 2.5mm;
+  background: #FFFFFF;
+}
+
+.visual-frame svg {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 54mm;
+  margin: 0 auto;
+}
+
+.stacked-dual-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+}
+
+.stacked-dual-visual .visual-frame {
+  padding: 1.8mm;
+}
+
+.stacked-dual-visual .visual-frame svg {
+  max-height: 36mm;
+}
+
+.visual-caption {
+  margin: 2mm 0 0 0;
+  font-size: 9.5pt;
+  color: var(--ink-secondary);
+  text-align: center;
+}
+
+/* Mission Steps */
+.mission-list {
+  margin: 0;
+  padding-left: 5mm;
+}
+
+.mission-list li {
+  margin-bottom: 1.5mm;
+}
+
+/* Print-Safe Worksheet Tables (>= 8.2mm input height, natural fit <= 182mm) */
+table.worksheet {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+  overflow-wrap: anywhere;
+  border-collapse: collapse;
+  font-size: 9pt;
+  margin-top: 1.2mm;
+}
+
+table.worksheet th {
+  background: var(--ink-primary);
+  color: #FFFFFF;
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
+  text-align: left;
+  padding: 1.8mm 2mm;
+  border: 1px solid var(--ink-primary);
+  font-size: 8.8pt;
+}
+
+table.worksheet td {
+  border: 1px solid var(--border-rule);
+  padding: 1.6mm 2mm;
+  height: 8.4mm;
+  vertical-align: middle;
+}
+
+table.worksheet tr.example-row td {
+  background: var(--surface-blush);
+  font-weight: 500;
+}
+
+table.worksheet tr.total-row td {
+  background: var(--surface-muted);
+  font-weight: 700;
+  border-top: 2px solid var(--ink-primary);
+}
+
+.tag-illustrative {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 7.5pt;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--brand-crimson);
+  color: var(--brand-crimson);
+  background: #FFFFFF;
+}
+
+/* Measurable Result Signature KPI Box */
+.result-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5mm;
+  padding: 3.5mm 4.5mm;
+  border: 2px solid var(--brand-crimson);
+  border-radius: 6px;
+  background: #FFFFFF;
+}
+
+.result-label {
+  font-weight: 700;
+  font-size: 10pt;
+}
+
+.result-line {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12pt;
+  font-weight: 700;
+  min-width: 58mm;
+  border-bottom: 1.5px dashed var(--ink-primary);
+  padding-bottom: 1mm;
+  text-align: right;
+  color: var(--ink-secondary);
+}
+
+/* Watch-Out Safety Box */
+.watchout-box {
+  padding: 3mm 4mm;
+  border: 1px solid #D97706;
+  border-left: 4px solid var(--status-warn-amber);
+  background: var(--status-warn-bg);
+  border-radius: 4px;
+  font-size: 9.8pt;
+}
+
+.watchout-title {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  color: var(--status-warn-amber);
+  text-transform: uppercase;
+  font-size: 8.5pt;
+  letter-spacing: 0.05em;
+  margin-bottom: 1mm;
+}
+
+/* Care / Helpline Box */
+.care-box {
+  padding: 3mm 4mm;
+  border: 1px solid #86EFAC;
+  border-left: 4px solid var(--status-safe-green);
+  background: var(--status-safe-bg);
+  border-radius: 4px;
+  font-size: 9.8pt;
+}
+
+.care-title {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  color: var(--status-safe-green);
+  font-size: 9pt;
+  margin-bottom: 1mm;
+}
+
+/* Reflection Ruled Lines */
+.reflection-box {
+  padding: 3mm 4mm;
+  border: 1px solid var(--border-rule);
+  border-radius: 6px;
+}
+
+.write-line {
+  height: 8.5mm;
+  border-bottom: 1px solid #B8B2BC;
+}
+
+/* Two-up utility cards */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+.stat-card {
+  border: 1px solid var(--border-rule);
+  border-radius: 6px;
+  padding: 3.5mm;
+  background: var(--surface-muted);
+}
+
+.stat-big {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 18pt;
+  font-weight: 700;
+  color: var(--brand-crimson);
+}
+
+/* Table of Contents & Quotes */
+.toc-section {
+  font-size: 9.2pt;
+}
+
+.toc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm 6mm;
+}
+
+.toc-week-hdr {
+  font-family: "Manrope", sans-serif;
+  font-size: 9.5pt;
+  font-weight: 800;
+  color: var(--brand-crimson);
+  border-bottom: 1.5px solid var(--brand-crimson);
+  padding-bottom: 1mm;
+  margin: 2.5mm 0 1.5mm 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7mm 0;
+  border-bottom: 1px dotted #DDD6DA;
+  font-size: 8.8pt;
+}
+
+.toc-list a {
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+
+.covenant-quote {
+  margin: 2.5mm 0 0 0;
+  padding: 3mm 4mm;
+  border: 1.5px solid var(--brand-crimson);
+  background: var(--surface-blush);
+  border-radius: 5px;
+  font-size: 9.2pt;
+}
+
+.week-banner {
+  padding: 7mm 8mm;
+  border-left: 5px solid var(--brand-crimson);
+  background: linear-gradient(90deg, #FFF2F3 0%, #FFFFFF 100%);
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 5mm;
+}

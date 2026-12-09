@@ -1,0 +1,218 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-canvas: var(--color-bg-canvas);
+  --color-subtle: var(--color-bg-subtle);
+  --color-card: var(--color-surface-card);
+  --color-brand-tint: var(--color-surface-brand-tint);
+  --color-gold-tint: var(--color-surface-gold-tint);
+
+  --color-brand: var(--color-brand-primary);
+  --color-brand-hover: var(--color-brand-primary-hover);
+  --color-brand-muted: var(--color-brand-secondary);
+
+  --color-ink: var(--color-ink-primary);
+  --color-ink-muted: var(--color-ink-secondary);
+  --color-ink-inverse: var(--color-ink-inverse);
+  --color-ink-warm: var(--color-ink-inverse-warm);
+
+  --color-gold: var(--color-accent-gold);
+  --color-gold-ink: var(--color-accent-gold-ink);
+  --color-gold-light: var(--color-accent-gold-light);
+
+  --color-border-hairline: var(--color-border-subtle);
+  --color-border-control: var(--color-border-control);
+
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+/* ==========================================================================
+   Base Document, Accessibility & Responsive Guardrails
+   All base rules stay inside @layer base so Tailwind utilities cleanly override!
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --interactive-min: 24px;
+  }
+
+  @media (pointer: coarse) {
+    :root {
+      --interactive-min: 44px;
+    }
+  }
+
+  html {
+    background-color: var(--color-bg-canvas);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    line-height: var(--leading-body);
+    scroll-padding-top: calc(var(--header-height) + 1rem);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-block-size: 100dvh;
+    background-color: var(--color-bg-canvas);
+    color: var(--color-ink-primary);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: rgb(143 29 34 / 0.14);
+  }
+
+  /* Prevent unbreakable URLs/code from widening flex/grid items */
+  :where(a, code) {
+    overflow-wrap: anywhere;
+  }
+
+  img,
+  video,
+  svg {
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  /* Balanced headings & orphan-free prose (applied selectively, never on *) */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  p,
+  blockquote,
+  li {
+    text-wrap: pretty;
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: var(--border-width-focus) solid var(--color-focus-ring);
+    outline-offset: 3px;
+  }
+
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+    color: var(--color-ink-primary);
+  }
+
+  :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+    border-color: var(--color-status-error-fg);
+    background-color: var(--color-status-error-bg);
+  }
+}
+
+/* Tabular figures for prices, counts, indexes, and dates */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Visually Hidden Utility (Accessible Screen-Reader & Skip-Link Pattern)
+   ========================================================================== */
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@keyframes sheet-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheet-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sheet-dialog[open] {
+  animation: sheet-slide-up 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.sheet-dialog[open]::backdrop {
+  animation: sheet-backdrop-in 0.22s ease-out forwards;
+}
+
+/* Animations and sheets cleanly scoped below */
+
+@keyframes quote-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-quote-marquee {
+  display: flex;
+  width: max-content;
+  animation: quote-marquee 26s linear infinite;
+  will-change: transform;
+}
+
+.animate-quote-marquee:hover,
+.animate-quote-marquee:focus-within {
+  animation-play-state: paused;
+}
+
+body:has([data-sticky-buy-bar]) {
+  padding-bottom: 5rem;
+}
+
+/* ==========================================================================
+   Motion & Forced Colors Accessibility
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-quote-marquee {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  .editorial-card,
+  .status-badge {
+    border: 1px solid CanvasText;
+  }
+}

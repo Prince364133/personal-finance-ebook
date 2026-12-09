@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 228" width="100%" role="img" aria-label="V-18 Credit Card Minimum Due Trap Chart">
+  <title>V-18 Credit Card Minimum Due Trap Chart</title>
+  <desc>Bar comparison showing ₹1,10,000 credit card balance taking 338 months and ₹4,87,104 total under 5 percent minimum due versus 25 months and ₹1,73,466 at a fixed ₹7,000 payment.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="228" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">THE MINIMUM-DUE TRAP [Illustrative: Rohan — ₹1,10,000 Card]</text>
+  <text x="360" y="42" text-anchor="middle" font-size="9.5" class="sub">Calculated @ 3.3%/mo + 18% GST on interest • Shows why RBI mandates warning statements</text>
+
+  <!-- Path A: MAD Only -->
+  <rect x="28" y="64" width="664" height="68" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.6"/>
+  <text x="42" y="86" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">OPTION A: PAYING ONLY 5% MINIMUM AMOUNT DUE (Min ₹200)</text>
+  <rect x="42" y="96" width="450" height="20" rx="4" fill="#A30F2D"/>
+  <text x="502" y="110" font-size="10.5" class="mono" fill="#A30F2D">338 Months (28.2 Yrs)</text>
+  <text x="42" y="127" font-size="9.5" class="mono" fill="#252126">Interest + GST Paid: ₹3,77,104  |  Total Cash Drained: ₹4,87,104</text>
+
+  <!-- Path B: Fixed ₹7,000/mo -->
+  <rect x="28" y="144" width="664" height="68" rx="6" fill="#ECFDF3" stroke="#166534" stroke-width="1.6"/>
+  <text x="42" y="166" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">OPTION B: COMMITTING A FIXED ₹7,000/MONTH PAYMENT</text>
+  <rect x="42" y="176" width="44" height="20" rx="4" fill="#166534"/>
+  <text x="96" y="190" font-size="10.5" class="mono" fill="#166534">25 Months (~2.1 Yrs) — SAVES ₹3,13,637!</text>
+  <text x="42" y="207" font-size="9.5" class="mono" fill="#252126">Interest + GST Paid: ₹63,466   |  Total Cash Paid: ₹1,73,466</text>
+
+</svg>

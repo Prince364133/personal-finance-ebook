@@ -1,0 +1,7 @@
+# THIR30 Release Changelog
+
+## v1.0.0-rc1 — Complete Internal Build & Verification (2026-12-09)
+- **Manuscript & Structure:** Completed all 30 daily action chapters (`Days 01–30`), Front Matter + Day 00 Baseline Scorecard, 14 named Back-Matter Toolkit worksheets/scripts/directories, and Bonus Chapter (*After the Last EMI*).
+- **Math & Companion Calculators:** Built exact `Decimal` Python calculation engine (`calc/core.py`), 7 verified household personas (`data/verified_numbers.json`, P-7 Deepak deficit/arrears triage safety flagged), and 5-tab protected OpenPyXL companion spreadsheet (`THIR30_Companion_Calculators.xlsx`) passing `17/17` unit, AST formula parity & edge-case tests (`<= ₹0.01`).
+- **2D Diagram Library & Print PDF:** Authored 28 XML-valid, colorblind-safe vector SVGs (`visuals/svg/v01..v28`) + accessibility alt text (`visuals/alt-text.csv`), embedded offline OFL fonts (`Manrope`, `Inter`, `IBM Plex Mono` incl. `₹`), and compiled 93-page A4 print-ready PDF (`THIR30_Workbook.pdf`) with `/Outlines` bookmarks and zero horizontal overflow (`scrollW === innerW === 688px`).
+- **Storefront, Delivery & Audits (`Phases 19–23`):** Built standalone 12-section storefront & HMAC-SHA256 webhook / 120s Private R2 SigV4 backend in `web/`, verified `citations.bib`, populated complete `release/` bundle, and wrote 6-gate reviewer reports (`reviews/1_accuracy_review.md`–`6_redteam_7_personas_review.md`; external Indian CA/advocate sign-off & 10–15 reader pilot remain required before commercial sale).

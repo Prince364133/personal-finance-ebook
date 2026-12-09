@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" width="100%" role="img" aria-label="V-13 Indian Loan Type Matrix">
+  <title>V-13 Indian Loan Type Matrix</title>
+  <desc>Seven-row comparison showing collateral status, typical APR band, and attack order across Indian loan categories.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="274" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">INDIAN LOAN-TYPE RISK &amp; PRIORITY MATRIX (Not All Debt Is Equal)</text>
+  <text x="28" y="52" font-size="9.5" class="label">Product Category</text>
+  <text x="225" y="52" font-size="9.5" class="label">Collateral</text>
+  <text x="340" y="52" font-size="9.5" class="label">Typical APR Band</text>
+  <text x="485" y="52" font-size="9.5" class="label">Attack Order</text>
+    <rect x="20" y="66" width="680" height="24" rx="3" fill="#FFF2F3"/>
+  <text x="28" y="82" font-size="9.5" class="label">Credit Card Revolver</text>
+  <text x="225" y="82" font-size="9" class="sub">Unsecured</text>
+  <text x="340" y="82" font-size="9.5" class="mono">36%–45% APR</text>
+  <text x="485" y="82" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">P1 — Urgent (if current)</text>  <rect x="20" y="94" width="680" height="24" rx="3" fill="#FFF2F3"/>
+  <text x="28" y="110" font-size="9.5" class="label">App / Consumer BNPL / Flat</text>
+  <text x="225" y="110" font-size="9" class="sub">Unsecured</text>
+  <text x="340" y="110" font-size="9.5" class="mono">18%–36% Eff.</text>
+  <text x="485" y="110" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">P1/P2 — Check KFS APR</text>  <rect x="20" y="122" width="680" height="24" rx="3" fill="#FEF3C7"/>
+  <text x="28" y="138" font-size="9.5" class="label">Unsecured Personal Loan</text>
+  <text x="225" y="138" font-size="9" class="sub">Unsecured</text>
+  <text x="340" y="138" font-size="9.5" class="mono">12%–22% APR</text>
+  <text x="485" y="138" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#92400E">P2 — High Priority</text>  <rect x="20" y="150" width="680" height="24" rx="3" fill="#F6F5F7"/>
+  <text x="28" y="166" font-size="9.5" class="label">Vehicle / Business Loan</text>
+  <text x="225" y="166" font-size="9" class="sub">Secured/Hybrid</text>
+  <text x="340" y="166" font-size="9.5" class="mono">9%–18% APR</text>
+  <text x="485" y="166" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">P2/P3 — Protect Asset</text>  <rect x="20" y="178" width="680" height="24" rx="3" fill="#F6F5F7"/>
+  <text x="28" y="194" font-size="9.5" class="label">Education Loan</text>
+  <text x="225" y="194" font-size="9" class="sub">Unsecured/Sec.</text>
+  <text x="340" y="194" font-size="9.5" class="mono">8.5%–12% APR</text>
+  <text x="485" y="194" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">P3 — Check Sec 80E w/ CA</text>  <rect x="20" y="206" width="680" height="24" rx="3" fill="#ECFDF3"/>
+  <text x="28" y="222" font-size="9.5" class="label">Floating Home Loan</text>
+  <text x="225" y="222" font-size="9" class="sub">Secured Asset</text>
+  <text x="340" y="222" font-size="9.5" class="mono">8.2%–9.5% APR</text>
+  <text x="485" y="222" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">P4 — Steady Prepay After High APR</text>  <rect x="20" y="234" width="680" height="24" rx="3" fill="#FFF2F3"/>
+  <text x="28" y="250" font-size="9.5" class="label">Informal / Overdue Arrears</text>
+  <text x="225" y="250" font-size="9" class="sub">Legal/Social Risk</text>
+  <text x="340" y="250" font-size="9.5" class="mono">Varies / Penalties</text>
+  <text x="485" y="250" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">TRIAGE FIRST (Safety Rule S-08)</text>
+
+</svg>

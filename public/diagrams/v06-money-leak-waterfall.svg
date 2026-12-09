@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="100%" role="img" aria-label="V-06 Financial X-Ray Cash Waterfall">
+  <title>V-06 Financial X-Ray Cash Waterfall</title>
+  <desc>Step-down waterfall chart deducting essentials, required EMIs, family support, and buffer from Ananya's ₹85,000 income to reveal ₹23,060 repayment surplus.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="262" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="24" text-anchor="middle" font-size="14" class="title">FINANCIAL X-RAY WATERFALL [Illustrative: Ananya]</text>
+  <line x1="30" y1="228" x2="690" y2="228" stroke="#252126" stroke-width="1.5"/>
+    <rect x="42" y="58" width="82" height="170" rx="3" fill="#252126"/>
+  <text x="83" y="52" text-anchor="middle" font-size="9.5" class="mono" fill="#252126">₹85,000</text>
+  <text x="83" y="244" text-anchor="middle" font-size="9.5" class="label">Net Pay</text>  <rect x="150" y="58" width="82" height="66" rx="3" fill="#554F57"/>
+  <text x="191" y="52" text-anchor="middle" font-size="9.5" class="mono" fill="#554F57">-₹33,000</text>
+  <text x="191" y="244" text-anchor="middle" font-size="9.5" class="label">-Essentials</text>  <rect x="258" y="124" width="82" height="36" rx="3" fill="#A30F2D"/>
+  <text x="299" y="118" text-anchor="middle" font-size="9.5" class="mono" fill="#A30F2D">-₹17,940</text>
+  <text x="299" y="244" text-anchor="middle" font-size="9.5" class="label">-Min EMIs</text>  <rect x="366" y="160" width="82" height="8" rx="3" fill="#554F57"/>
+  <text x="407" y="154" text-anchor="middle" font-size="9.5" class="mono" fill="#554F57">-₹4,000</text>
+  <text x="407" y="244" text-anchor="middle" font-size="9.5" class="label">-Obligatory</text>  <rect x="474" y="168" width="82" height="14" rx="3" fill="#92400E"/>
+  <text x="515" y="162" text-anchor="middle" font-size="9.5" class="mono" fill="#92400E">-₹7,000</text>
+  <text x="515" y="244" text-anchor="middle" font-size="9.5" class="label">-Buffer/Cap</text>  <rect x="582" y="182" width="82" height="46" rx="3" fill="#166534"/>
+  <text x="623" y="176" text-anchor="middle" font-size="9.5" class="mono" fill="#166534">₹23,060</text>
+  <text x="623" y="244" text-anchor="middle" font-size="9.5" class="label">Surplus (A)</text>
+
+</svg>

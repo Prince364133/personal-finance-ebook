@@ -1,0 +1,231 @@
+{
+  "personas": {
+    "P-1": {
+      "name": "Rohan",
+      "debt_totals": {
+        "regular_principal": "128000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "128000.00",
+        "total_monthly_dues": "8750.00"
+      },
+      "drr": {
+        "drr_pct": "13.5",
+        "band": "comfortable",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "29250.00",
+        "additional_repayment_capacity": "23750.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "5449.00",
+        "annual_leak": "65388.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 5,
+      "avalanche_interest": "10622.09",
+      "snowball_months": 5,
+      "snowball_interest": "11209.42",
+      "interest_saved_avalanche": "587.33"
+    },
+    "P-2": {
+      "name": "Ananya",
+      "debt_totals": {
+        "regular_principal": "545000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "545000.00",
+        "total_monthly_dues": "17940.00"
+      },
+      "drr": {
+        "drr_pct": "21.1",
+        "band": "comfortable",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "30060.00",
+        "additional_repayment_capacity": "23060.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "6150.00",
+        "annual_leak": "73800.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 15,
+      "avalanche_interest": "51763.33",
+      "snowball_months": 15,
+      "snowball_interest": "52571.62",
+      "interest_saved_avalanche": "808.29"
+    },
+    "P-3": {
+      "name": "Vikram & Priya",
+      "debt_totals": {
+        "regular_principal": "2650000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "2650000.00",
+        "total_monthly_dues": "27950.00"
+      },
+      "drr": {
+        "drr_pct": "20.0",
+        "band": "comfortable",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "48050.00",
+        "additional_repayment_capacity": "34050.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "6500.00",
+        "annual_leak": "78000.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 52,
+      "avalanche_interest": "538429.47",
+      "snowball_months": 52,
+      "snowball_interest": "538429.47",
+      "interest_saved_avalanche": "0.00"
+    },
+    "P-4": {
+      "name": "Karthik",
+      "debt_totals": {
+        "regular_principal": "452000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "452000.00",
+        "total_monthly_dues": "16075.00"
+      },
+      "drr": {
+        "drr_pct": "30.9",
+        "band": "moderate",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "11925.00",
+        "additional_repayment_capacity": "8425.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "2800.00",
+        "annual_leak": "33600.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 22,
+      "avalanche_interest": "71964.48",
+      "snowball_months": 22,
+      "snowball_interest": "73486.68",
+      "interest_saved_avalanche": "1522.20"
+    },
+    "P-5": {
+      "name": "Neha",
+      "debt_totals": {
+        "regular_principal": "410000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "410000.00",
+        "total_monthly_dues": "10525.00"
+      },
+      "drr": {
+        "drr_pct": "19.1",
+        "band": "comfortable",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "12475.00",
+        "additional_repayment_capacity": "5475.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "3000.00",
+        "annual_leak": "36000.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 30,
+      "avalanche_interest": "64513.59",
+      "snowball_months": 30,
+      "snowball_interest": "64513.59",
+      "interest_saved_avalanche": "0.00"
+    },
+    "P-6": {
+      "name": "Suresh",
+      "debt_totals": {
+        "regular_principal": "1050000.00",
+        "overdue_arrears": "0.00",
+        "total_debt": "1050000.00",
+        "total_monthly_dues": "27850.00"
+      },
+      "drr": {
+        "drr_pct": "25.3",
+        "band": "comfortable",
+        "warning": "False"
+      },
+      "cash_flow": {
+        "true_surplus": "26150.00",
+        "additional_repayment_capacity": "17150.00",
+        "is_deficit": "False"
+      },
+      "leaks": {
+        "monthly_leak": "5000.00",
+        "annual_leak": "60000.00"
+      },
+      "triage_required": false,
+      "avalanche_months": 27,
+      "avalanche_interest": "143947.72",
+      "snowball_months": 27,
+      "snowball_interest": "143947.72",
+      "interest_saved_avalanche": "0.00"
+    },
+    "P-7": {
+      "name": "Deepak",
+      "debt_totals": {
+        "regular_principal": "438000.00",
+        "overdue_arrears": "28000.00",
+        "total_debt": "466000.00",
+        "total_monthly_dues": "22600.00"
+      },
+      "drr": {
+        "drr_pct": "53.8",
+        "band": "high_stress",
+        "warning": "True"
+      },
+      "cash_flow": {
+        "true_surplus": "-5600.00",
+        "additional_repayment_capacity": "0.00",
+        "is_deficit": "True"
+      },
+      "leaks": {
+        "monthly_leak": "1700.00",
+        "annual_leak": "20400.00"
+      },
+      "triage_required": true,
+      "avalanche_months": null,
+      "avalanche_interest": null,
+      "snowball_months": null,
+      "snowball_interest": null,
+      "interest_saved_avalanche": null,
+      "note": "Monthly deficit or active arrears detected: pause optimization & route immediately to Day 20 written restructuring + Day 23 income stabilization."
+    }
+  },
+  "special_worked_models": {
+    "rohan_card_110k_mad_vs_7000": {
+      "mad_months": 338,
+      "mad_capped": false,
+      "mad_interest_gst": "377103.80",
+      "mad_total_paid": "487103.80",
+      "fixed_months": 25,
+      "fixed_interest_gst": "63466.42",
+      "fixed_total_paid": "173466.42"
+    },
+    "karthik_flat_9_5_to_effective": {
+      "quoted_flat_emi": "12075.00",
+      "effective_reducing_apr_pct": "16.80",
+      "multiplier_vs_flat": "1.77"
+    },
+    "vikram_home_25L_year1": {
+      "emi": "23022.26",
+      "year1_interest": "216386.33",
+      "year1_principal": "59880.79",
+      "prepay_2L_months_saved": 36,
+      "prepay_2L_interest_saved": "636375.61"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="100%" role="img" aria-label="V-14 Where Should Your Next Rupee Go Decision Tree">
+  <title>V-14 Where Should Your Next Rupee Go Decision Tree</title>
+  <desc>Four-gate safety decision tree protecting essentials, overdue arrears cure, minimums, and starter buffer before extra loan attack.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="316" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">PRIORITY DECISION TREE — WHERE DOES THE NEXT RUPEE GO?</text>
+    <rect x="30" y="50" width="440" height="34" rx="5" fill="#252126" stroke="#92400E" stroke-width="1.4"/>
+  <text x="250.0" y="71" text-anchor="middle" font-size="9.5" font-family="Manrope,sans-serif" font-weight="800" fill="#FFFFFF">SURPLUS ARRIVES — Q1: Survival Essentials (Food, Rent, Health) Paid?</text>  <line x1="250" y1="84" x2="250" y2="102" stroke="#252126" stroke-width="1.5"/>  <text x="486" y="71" font-size="9.5" class="mono" fill="#A30F2D">NO -&gt; Essentials FIRST</text>  <rect x="30" y="102" width="440" height="34" rx="5" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.4"/>
+  <text x="250.0" y="123" text-anchor="middle" font-size="9.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">Q2: Any Overdue Arrears / Legal Notice / Secured Default Risk?</text>  <line x1="250" y1="136" x2="250" y2="154" stroke="#252126" stroke-width="1.5"/>  <text x="486" y="123" font-size="9.5" class="mono" fill="#A30F2D">YES -&gt; Cure Arrears FIRST</text>  <rect x="30" y="154" width="440" height="34" rx="5" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.4"/>
+  <text x="250.0" y="175" text-anchor="middle" font-size="9.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">Q3: All Contractual Minimum EMIs Paid Current This Month?</text>  <line x1="250" y1="188" x2="250" y2="206" stroke="#252126" stroke-width="1.5"/>  <text x="486" y="175" font-size="9.5" class="mono" fill="#A30F2D">NO -&gt; Clear Minimums FIRST</text>  <rect x="30" y="206" width="440" height="34" rx="5" fill="#FEF3C7" stroke="#92400E" stroke-width="1.4"/>
+  <text x="250.0" y="227" text-anchor="middle" font-size="9.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">Q4: Starter Emergency Buffer (₹10k–₹15k) Funded?</text>  <line x1="250" y1="240" x2="250" y2="258" stroke="#252126" stroke-width="1.5"/>  <text x="486" y="227" font-size="9.5" class="mono" fill="#A30F2D">NO -&gt; Split Buffer FIRST</text>  <rect x="30" y="258" width="660" height="42" rx="5" fill="#ECFDF3" stroke="#166534" stroke-width="1.4"/>
+  <text x="360.0" y="279" text-anchor="middle" font-size="9.5" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">YES TO ALL -&gt; FIRE 100% EXTRA TO #1 PRIORITY TARGET LOAN (Avalanche or Justified Quick Win)</text>
+
+</svg>

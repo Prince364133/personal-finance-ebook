@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 245" width="100%" role="img" aria-label="V-05 Debt Stack Comparison Bars (Balance vs APR)">
+  <title>V-05 Debt Stack Comparison Bars (Balance vs APR)</title>
+  <desc>Paired horizontal bar chart comparing balance size versus interest rate across Ananya's three loans, highlighting Personal Loan A at 18 percent.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="245" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">BALANCE SIZE vs. INTEREST RATE [Illustrative: Ananya — ₹5,45,000]</text>
+  <text x="235" y="52" font-size="10" class="label">Principal Balance (Size)</text>
+  <text x="485" y="52" font-size="10" class="label">Effective APR Cost (Target)</text>
+    <rect x="20" y="68" width="680" height="44" rx="5" fill="#F6F5F7"/>
+  <text x="30" y="94" font-size="10.5" class="label">Personal Loan C</text>
+  <rect x="180" y="79" width="160" height="18" rx="3" fill="#252126"/>
+  <text x="348" y="92" font-size="10" class="mono">₹3,20,000</text>
+  <rect x="442" y="79" width="82" height="18" rx="3" fill="#554F57"/>
+  <text x="532" y="92" font-size="9.5" class="mono" fill="#554F57">13.5%</text>  <rect x="20" y="122" width="680" height="44" rx="5" fill="#FFF2F3"/>
+  <text x="30" y="148" font-size="10.5" class="label">Personal Loan A (App)</text>
+  <rect x="180" y="133" width="90" height="18" rx="3" fill="#252126"/>
+  <text x="278" y="146" font-size="10" class="mono">₹1,80,000</text>
+  <rect x="442" y="133" width="112" height="18" rx="3" fill="#A30F2D"/>
+  <text x="562" y="146" font-size="9.5" class="mono" fill="#A30F2D">18.0% ★ Top APR</text>  <rect x="20" y="176" width="680" height="44" rx="5" fill="#F6F5F7"/>
+  <text x="30" y="202" font-size="10.5" class="label">Personal Loan B</text>
+  <rect x="180" y="187" width="24" height="18" rx="3" fill="#252126"/>
+  <text x="212" y="200" font-size="10" class="mono">₹45,000</text>
+  <rect x="442" y="187" width="86" height="18" rx="3" fill="#554F57"/>
+  <text x="536" y="200" font-size="9.5" class="mono" fill="#554F57">14.0%</text>
+
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 228" width="100%" role="img" aria-label="V-07 Eight Money Leak Categories">
+  <title>V-07 Eight Money Leak Categories</title>
+  <desc>Eight-card scanner grid covering food convenience, forgotten subscriptions, emotional UPI impulse, fees, transport, household waste, social pressure, and mixed business cash.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="228" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="14" class="title">THE 8 INDIAN MONEY-LEAK CATEGORIES TO SCAN</text>
+    <rect x="20" y="54" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="29" y="74" font-size="10" class="mono" fill="#A30F2D">#01</text>
+  <text x="29" y="92" font-size="10" class="label">Convenience Delivery</text>
+  <text x="29" y="108" font-size="8" class="sub">Frequent food/grocery delivery fees</text>  <rect x="192" y="54" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="201" y="74" font-size="10" class="mono" fill="#A30F2D">#02</text>
+  <text x="201" y="92" font-size="10" class="label">Unused Subscriptions</text>
+  <text x="201" y="108" font-size="8" class="sub">Idle OTT, cloud &amp; gym mandates</text>  <rect x="364" y="54" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="373" y="74" font-size="10" class="mono" fill="#A30F2D">#03</text>
+  <text x="373" y="92" font-size="10" class="label">Late-Night Impulse</text>
+  <text x="373" y="108" font-size="8" class="sub">1-tap BNPL / wardrobe buys</text>  <rect x="536" y="54" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="545" y="74" font-size="10" class="mono" fill="#A30F2D">#04</text>
+  <text x="545" y="92" font-size="10" class="label">Penalty &amp; Bounce Fees</text>
+  <text x="545" y="108" font-size="8" class="sub">Min-due interest &amp; NACH charges</text>  <rect x="20" y="136" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="29" y="156" font-size="10" class="mono" fill="#A30F2D">#05</text>
+  <text x="29" y="174" font-size="10" class="label">Transport Bleed</text>
+  <text x="29" y="190" font-size="8" class="sub">Surge cabs vs planned pass/metro</text>  <rect x="192" y="136" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="201" y="156" font-size="10" class="mono" fill="#A30F2D">#06</text>
+  <text x="201" y="174" font-size="10" class="label">Household Over-Ordering</text>
+  <text x="201" y="190" font-size="8" class="sub">Spoiled groceries &amp; extra runs</text>  <rect x="364" y="136" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="373" y="156" font-size="10" class="mono" fill="#A30F2D">#07</text>
+  <text x="373" y="174" font-size="10" class="label">Social Comparison</text>
+  <text x="373" y="190" font-size="8" class="sub">Obligatory gifts &amp; outings</text>  <rect x="536" y="136" width="162" height="72" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.2"/>
+  <text x="545" y="156" font-size="10" class="mono" fill="#A30F2D">#08</text>
+  <text x="545" y="174" font-size="10" class="label">Business Cash Mixing</text>
+  <text x="545" y="190" font-size="8" class="sub">Using shop till for home bills</text>
+
+</svg>

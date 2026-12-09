@@ -1,0 +1,39 @@
+# Dependencies
+/node_modules
+/web/node_modules
+/.pnp
+.pnp.*
+
+# Next.js & Build Artifacts
+/.next/
+/web/.next/
+/out/
+/build/output/
+/.open-next/
+/.wrangler/
+/.vercel
+
+# Local Secrets & Runtime State (NEVER commit real secrets)
+.env
+.env*
+!.env.example
+.data/
+
+# Private Commercial PDF & Paid 93-Page Images (Stored locally + Private Cloudflare R2 ONLY)
+/private-assets/
+/release/*.pdf
+/release/*.xlsx
+
+# Python / QA Caches & Logs
+__pycache__/
+*.pyc
+.pytest_cache/
+/coverage
+/playwright-report/
+/test-results/
+/.verify-*
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts

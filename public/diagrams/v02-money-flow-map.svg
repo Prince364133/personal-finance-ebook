@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="100%" role="img" aria-label="V-02 Four-Lane Money-Flow Map">
+  <title>V-02 Four-Lane Money-Flow Map</title>
+  <desc>Horizontal flow diagram splitting ₹65,000 illustrative monthly income into four lanes: Protect ₹27,000, Commitments ₹8,750, Stabilise ₹5,500, and Direct Attack Surplus ₹23,750.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="320" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="14" class="title">4-LANE MONEY-FLOW MAP [Illustrative: Rohan — ₹65,000/mo]</text>
+  <text x="360" y="45" text-anchor="middle" font-size="10" class="sub">Every incoming rupee gets assigned one clear functional job before month start.</text>
+  <rect x="30" y="128" width="148" height="74" rx="8" fill="#252126"/>
+  <text x="104" y="156" text-anchor="middle" font-size="10" font-family="Inter,sans-serif" fill="#FFF2F3">NET TAKE-HOME PAY</text>
+  <text x="104" y="180" text-anchor="middle" font-size="18" class="mono" fill="#FFFFFF">₹65,000</text>
+    <path d="M 178 165 C 235 165, 225 96, 275 96" fill="none" stroke="#D7D2D9" stroke-width="3"/>
+  <rect x="275" y="74" width="415" height="44" rx="6" fill="#ECFDF3" stroke="#166534" stroke-width="1.5"/>
+  <text x="289" y="92" font-size="11" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">1. PROTECT</text>
+  <text x="289" y="108" font-size="9.5" font-family="Inter,sans-serif" fill="#554F57">Essentials (E) + Obligatory Support (P)</text>
+  <text x="676" y="94" text-anchor="end" font-size="12" class="mono" fill="#252126">₹27,000</text>
+  <text x="676" y="109" text-anchor="end" font-size="9.5" class="mono" fill="#554F57">41.5%</text>  <path d="M 178 165 C 235 165, 225 152, 275 152" fill="none" stroke="#D7D2D9" stroke-width="3"/>
+  <rect x="275" y="130" width="415" height="44" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.5"/>
+  <text x="289" y="148" font-size="11" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">2. COMMITMENTS</text>
+  <text x="289" y="164" font-size="9.5" font-family="Inter,sans-serif" fill="#554F57">Contractual Minimum EMIs &amp; Cards</text>
+  <text x="676" y="150" text-anchor="end" font-size="12" class="mono" fill="#252126">₹8,750</text>
+  <text x="676" y="165" text-anchor="end" font-size="9.5" class="mono" fill="#554F57">13.5%</text>  <path d="M 178 165 C 235 165, 225 208, 275 208" fill="none" stroke="#D7D2D9" stroke-width="3"/>
+  <rect x="275" y="186" width="415" height="44" rx="6" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <text x="289" y="204" font-size="11" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">3. STABILISE</text>
+  <text x="289" y="220" font-size="9.5" font-family="Inter,sans-serif" fill="#554F57">Starter Buffer (B) + Living Cap (C)</text>
+  <text x="676" y="206" text-anchor="end" font-size="12" class="mono" fill="#252126">₹5,500</text>
+  <text x="676" y="221" text-anchor="end" font-size="9.5" class="mono" fill="#554F57">8.5%</text>  <path d="M 178 165 C 235 165, 225 264, 275 264" fill="none" stroke="#D7D2D9" stroke-width="3"/>
+  <rect x="275" y="242" width="415" height="44" rx="6" fill="#A30F2D" stroke="#252126" stroke-width="1.5"/>
+  <text x="289" y="260" font-size="11" font-family="Manrope,sans-serif" font-weight="800" fill="#FFFFFF">4. DIRECT (LASER)</text>
+  <text x="289" y="276" font-size="9.5" font-family="Inter,sans-serif" fill="#FFF2F3">Additional Repayment Surplus (A)</text>
+  <text x="676" y="262" text-anchor="end" font-size="12" class="mono" fill="#FFFFFF">₹23,750</text>
+  <text x="676" y="277" text-anchor="end" font-size="9.5" class="mono" fill="#FFF2F3">36.5%</text>
+
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" width="100%" role="img" aria-label="V-15 Snowball vs Avalanche Comparison">
+  <title>V-15 Snowball vs Avalanche Comparison</title>
+  <desc>Side-by-side comparison showing Avalanche saving ₹1,211 over Snowball on Ananya's ₹5,45,000 stack while Snowball closes Loan B in Month 7.</desc>
+  <style>
+    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
+    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
+    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="720" height="224" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" class="title">SNOWBALL vs. AVALANCHE [Illustrative: Ananya ₹5,45,000 + ₹5,000/mo Surplus]</text>
+  <text x="360" y="42" text-anchor="middle" font-size="9.5" class="sub">Exact Decimal Schedule Comparison • Both retire all 3 Personal Loans cleanly in 29 months</text>
+
+  <rect x="28" y="60" width="322" height="148" rx="6" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.6"/>
+  <text x="42" y="84" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">OPTION 1: AVALANCHE (18% Rate First)</text>
+  <text x="42" y="106" font-size="9.5" class="label">1st Account Closed: Month 18 (PL A + PL B)</text>
+  <text x="42" y="126" font-size="9.5" class="label">Final Payoff Month: Month 29</text>
+  <text x="42" y="150" font-size="11" class="mono" fill="#A30F2D">Total Interest: ₹1,01,465</text>
+  <text x="42" y="172" font-size="9.5" class="mono" fill="#166534">★ Saves ₹1,211 Highest-Math Winner</text>
+  <text x="42" y="192" font-size="8.5" class="sub">Best when rate gap is huge (Cards 40% vs Loan 13%)</text>
+
+  <rect x="370" y="60" width="322" height="148" rx="6" fill="#F6F5F7" stroke="#252126" stroke-width="1.6" stroke-dasharray="6 3"/>
+  <text x="384" y="84" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">OPTION 2: SNOWBALL (₹45k Balance First)</text>
+  <text x="384" y="106" font-size="9.5" class="label">1st Account Closed: Month 07! (11 mo faster win)</text>
+  <text x="384" y="126" font-size="9.5" class="label">Final Payoff Month: Month 29</text>
+  <text x="384" y="150" font-size="11" class="mono" fill="#252126">Total Interest: ₹1,02,676</text>
+  <text x="384" y="172" font-size="9.5" class="mono" fill="#92400E">Costs +₹1,211 (~₹42/mo) for Early Momentum</text>
+  <text x="384" y="192" font-size="8.5" class="sub">Best ONLY when small quick win stops dropout</text>
+
+</svg>
