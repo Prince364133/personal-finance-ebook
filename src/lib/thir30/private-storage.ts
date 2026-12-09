@@ -162,10 +162,16 @@ export async function readPrivateThir30Asset(
     }
   }
 
-  // Serverless R2 fallback if configured in env
-  const accountId = cleanEnv(process.env.THIR30_R2_ACCOUNT_ID);
-  const accessKeyId = cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID);
-  const secretAccessKey = cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY);
+  // Serverless R2 fallback if configured in env (supports THIR30_R2_* or standard CLOUDFLARE_* / R2_* names)
+  const accountId =
+    cleanEnv(process.env.THIR30_R2_ACCOUNT_ID) ||
+    cleanEnv(process.env.CLOUDFLARE_ACCOUNT_ID);
+  const accessKeyId =
+    cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID) ||
+    cleanEnv(process.env.R2_ACCESS_KEY_ID);
+  const secretAccessKey =
+    cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY) ||
+    cleanEnv(process.env.R2_SECRET_ACCESS_KEY);
   const bucket =
     cleanEnv(process.env.THIR30_R2_PRIVATE_BUCKET) || "thir30-private-deliveries";
 
@@ -192,9 +198,15 @@ export function getPrivateR2DownloadRedirectUrl(
   objectKey: string,
   downloadFilename: string,
 ): string | null {
-  const accountId = cleanEnv(process.env.THIR30_R2_ACCOUNT_ID);
-  const accessKeyId = cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID);
-  const secretAccessKey = cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY);
+  const accountId =
+    cleanEnv(process.env.THIR30_R2_ACCOUNT_ID) ||
+    cleanEnv(process.env.CLOUDFLARE_ACCOUNT_ID);
+  const accessKeyId =
+    cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID) ||
+    cleanEnv(process.env.R2_ACCESS_KEY_ID);
+  const secretAccessKey =
+    cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY) ||
+    cleanEnv(process.env.R2_SECRET_ACCESS_KEY);
   const bucket =
     cleanEnv(process.env.THIR30_R2_PRIVATE_BUCKET) || "thir30-private-deliveries";
   if (!accountId || !accessKeyId || !secretAccessKey) return null;
@@ -223,9 +235,9 @@ export function hasPrivateThir30WorkbookConfigured(): boolean {
     "THIR30_Workbook.pdf",
   );
   const hasR2 = Boolean(
-    cleanEnv(process.env.THIR30_R2_ACCOUNT_ID) &&
-      cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID) &&
-      cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY),
+    (cleanEnv(process.env.THIR30_R2_ACCOUNT_ID) || cleanEnv(process.env.CLOUDFLARE_ACCOUNT_ID)) &&
+      (cleanEnv(process.env.THIR30_R2_ACCESS_KEY_ID) || cleanEnv(process.env.R2_ACCESS_KEY_ID)) &&
+      (cleanEnv(process.env.THIR30_R2_SECRET_ACCESS_KEY) || cleanEnv(process.env.R2_SECRET_ACCESS_KEY)),
   );
   return existsSync(localPdf) || existsSync(releasePdf) || hasR2;
 }
