@@ -251,9 +251,11 @@ export function Thir30HomeView() {
               >
                 <video
                   src={v.src}
-                  controls
-                  preload="metadata"
+                  autoPlay
+                  loop
+                  muted
                   playsInline
+                  preload="metadata"
                   className="aspect-video w-full bg-black"
                 />
                 <figcaption className="flex items-start gap-3 px-4 py-3.5">

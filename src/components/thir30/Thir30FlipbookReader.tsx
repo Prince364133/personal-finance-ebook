@@ -616,8 +616,9 @@ export function Thir30FlipbookReader({
                   <video
                     key={activeVideo.id}
                     src={activeVideo.src}
-                    controls
                     autoPlay
+                    loop
+                    muted
                     playsInline
                     className="aspect-video w-full"
                   />
