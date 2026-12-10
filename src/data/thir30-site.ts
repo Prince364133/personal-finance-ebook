@@ -1,3 +1,78 @@
+export interface ShowcaseImageMeta {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  badge?: string;
+}
+
+export const THIR30_SHOWCASE_IMAGES = {
+  hero: {
+    src: "/images/showcase/hero-break-debt-cycle.jpg",
+    width: 819,
+    height: 1024,
+    alt: "THIR30: Break the Debt Cycle — The 30-Day Money Laser System digital workbook for Indian loans and EMIs (₹199)",
+    caption:
+      "The 30-Day Money Laser System — understand your total debt, spot monthly leaks, and build a realistic 90-day plan.",
+    badge: "India ₹ Edition",
+  },
+  problemMirror: {
+    src: "/images/showcase/loans-controlling-life.jpg",
+    width: 819,
+    height: 1024,
+    alt: "Are your loans controlling your life? Personal Loan EMI, Credit Card Bill, and Home Loan statements alongside the THIR30 workbook",
+    caption:
+      "Seeing every personal loan, credit card bill, and home loan statement in one calm system ends monthly guesswork.",
+    badge: "Day 01 Clarity",
+  },
+  loanLoop: {
+    src: "/images/showcase/loan-loop-30-day-journey.jpg",
+    width: 935,
+    height: 1024,
+    alt: "Stuck in the Loan Loop infographic and The 30-Day Journey from Week 1 Know Your Numbers to Week 4 Execute and Stay Consistent",
+    caption:
+      "How Weeks 1–4 break the EMI -> Credit Card -> Personal Loan -> Higher Interest cycle.",
+    badge: "30-Day Journey",
+  },
+  fourWeekSystem: {
+    src: "/images/showcase/workbook-30-actions-system.jpg",
+    width: 819,
+    height: 1024,
+    alt: "THIR30 30 Days, 30 Actions, A Smarter Repayment Plan workbook covering Home Loan EMI, Car Loan EMI, and Personal Loan schedules",
+    caption:
+      "30 daily 15-minute modules covering Home, Car, Personal & Credit Card EMIs without spreadsheet overwhelm.",
+    badge: "30 Days · 30 Actions",
+  },
+  toolkit: {
+    src: "/images/showcase/toolkit-worksheets-roadmap.jpg",
+    width: 819,
+    height: 1024,
+    alt: "THIR30 toolkit worksheets including Debt Tracker, Monthly Budget, EMI Calendar, Money Leak Detector, Repayment Strategy, and 90-Day Roadmap",
+    caption:
+      "All 6 core worksheets and calculators inside your PDF workbook, 5-Tab Excel kit, and interactive Flipbook drawer.",
+    badge: "Complete Toolkit",
+  },
+  day30Control: {
+    src: "/images/showcase/loan-confusion-to-control.jpg",
+    width: 819,
+    height: 1024,
+    alt: "Before and after comparison from Loan Confusion to Financial Control with THIR30: Stop Guessing, Start Planning",
+    caption:
+      "Stop guessing across scattered EMIs — walk out of Day 30 with a clear, prioritized financial control plan.",
+    badge: "Day 1 -> Day 30",
+  },
+  offerDesk: {
+    src: "/images/showcase/offer-desk-edition.jpg",
+    width: 819,
+    height: 1024,
+    alt: "THIR30 digital workbook edition on a clean desk alongside calculator and My Financial Plan checklist for ₹199",
+    caption:
+      "One-time ₹199 digital edition: instant 93-page PDF, 5-tab Excel calculators, and 3D swipe flipbook access.",
+    badge: "₹199 One-Time",
+  },
+} as const satisfies Record<string, ShowcaseImageMeta>;
+
 export interface WeekPreview {
   week: number;
   title: string;

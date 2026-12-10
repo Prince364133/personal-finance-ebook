@@ -1,4 +1,6 @@
 import { createHmac } from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
 import React from "react";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -24,6 +26,7 @@ import {
   clearPurchaseDedupeMemoryForTests,
   trackPurchaseOnce,
 } from "@/lib/meta-pixel";
+import { THIR30_SHOWCASE_IMAGES } from "@/data/thir30-site";
 import { Thir30HomeView } from "@/components/thir30/Thir30HomeView";
 import { Thir30FlipbookReader } from "@/components/thir30/Thir30FlipbookReader";
 
@@ -56,6 +59,24 @@ describe("Standalone THIR30 Website — End-to-End API, Payment Gate, CRM & Read
     expect(html).not.toContain("All 33 Curated Ebooks");
     expect(html).not.toContain("55%");
     expect(screen.getAllByText(/199/).length).toBeGreaterThan(0);
+  });
+
+  it("renders hero showcase image by default, keeps diagram tabs interactive, and resolves all 7 public images", () => {
+    render(React.createElement(Thir30HomeView));
+
+    for (const meta of Object.values(THIR30_SHOWCASE_IMAGES)) {
+      const fileOnDisk = path.join(process.cwd(), "public", meta.src.replace(/^\//, ""));
+      expect(fs.existsSync(fileOnDisk)).toBe(true);
+      const rendered = document.querySelector(`img[src="${meta.src}"]`);
+      expect(rendered).not.toBeNull();
+      expect(rendered?.getAttribute("alt")).toBe(meta.alt);
+    }
+
+    fireEvent.click(screen.getByRole("button", { name: "Debt Stack" }));
+    expect(document.querySelector('img[src="/diagrams/v05-debt-stack-bars.svg"]')).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: "Workbook" }));
+    expect(document.querySelector(`img[src="${THIR30_SHOWCASE_IMAGES.hero.src}"]`)).not.toBeNull();
   });
 
   it("creates live 180 Pay session and strictly locks Thank-You PDF download until settled webhook", async () => {
