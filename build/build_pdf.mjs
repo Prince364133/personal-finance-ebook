@@ -1,12 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
 
-const rootWorkspace = "c:\\Users\\saavi\\Desktop\\Ebook selfhelp";
-const require = createRequire(path.join(rootWorkspace, "package.json"));
+const baseDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const require = createRequire(path.join(baseDir, "package.json"));
 const { chromium } = require("playwright");
-
-const baseDir = path.join(rootWorkspace, "personal finance ebook");
 const outDir = path.join(baseDir, "build", "output");
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -43,13 +42,15 @@ async function main() {
     tagged: true,
     displayHeaderFooter: true,
     headerTemplate: `
-      <div style="width:100%;font-family:Inter,sans-serif;font-size:8px;color:#554F57;padding:0 16mm;display:flex;justify-content:space-between;">
-        <span>THIR30 · Break the Debt Cycle</span>
+      <div style="width:100%;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:7.5px;letter-spacing:0.08em;color:#5C5257;padding:0 16mm 0 16mm;display:flex;justify-content:space-between;align-items:center;">
+        <span style="color:#A30F2D;font-weight:700;">THIR30</span>
+        <span style="color:#B58A4A;">Break the Debt Cycle</span>
         <span>The 30-Day Money Laser Workbook</span>
       </div>`,
     footerTemplate: `
-      <div style="width:100%;font-family:Inter,sans-serif;font-size:8px;color:#554F57;padding:0 16mm;display:flex;justify-content:space-between;">
-        <span>General Financial Education · India Edition (₹)</span>
+      <div style="width:100%;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:7.5px;letter-spacing:0.06em;color:#5C5257;padding:0 16mm;display:flex;justify-content:space-between;align-items:center;">
+        <span>General Financial Education &middot; India Edition (&#8377;)</span>
+        <span style="color:#B58A4A;">&#9670;</span>
         <span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span>
       </div>`,
     margin: {

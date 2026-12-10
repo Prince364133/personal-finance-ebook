@@ -11,12 +11,17 @@ SVG_DIR.mkdir(parents=True, exist_ok=True)
 
 PAL = {
     "crimson": "#A30F2D",
+    "crimson_deep": "#6E1019",
     "red": "#E63B50",
-    "blush": "#FFF2F3",
-    "ink": "#252126",
-    "slate": "#554F57",
-    "border": "#D7D2D9",
-    "muted": "#F6F5F7",
+    "blush": "#FDF1F2",
+    "ink": "#211B1D",
+    "ink_deep": "#1B1618",
+    "slate": "#5C5257",
+    "border": "#E3DCD8",
+    "gold": "#B58A4A",
+    "gold_light": "#E9D9B8",
+    "paper": "#FDFBF7",
+    "muted": "#F6F4F1",
     "green": "#166534",
     "green_bg": "#ECFDF3",
     "amber": "#92400E",
@@ -26,18 +31,47 @@ PAL = {
 
 
 def wrap_svg(width: int, height: int, title: str, desc: str, body: str) -> str:
+    has_footer = height >= 170
+    footer_y = height - 12
+    footer_html = ""
+    if has_footer:
+        footer_html = (
+            f'  <line x1="18" y1="{footer_y - 4}" x2="{width - 18}" y2="{footer_y - 4}" stroke="{PAL["border"]}" stroke-width="0.8"/>\n'
+            f'  <text x="18" y="{footer_y + 6}" class="eyebrow" font-size="7.5" fill="{PAL["slate"]}">THIR30 · BREAK THE DEBT CYCLE</text>\n'
+            f'  <text x="{width - 18}" y="{footer_y + 6}" text-anchor="end" class="eyebrow" font-size="7.5" fill="{PAL["slate"]}">MONEY LASER WORKBOOK</text>\n'
+        )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
         f'width="100%" role="img" aria-label="{title}">\n'
         f"  <title>{title}</title>\n"
         f"  <desc>{desc}</desc>\n"
+        f'  <defs>\n'
+        f'    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">\n'
+        f'      <stop offset="0" stop-color="{PAL["crimson"]}"/>\n'
+        f'      <stop offset="0.55" stop-color="{PAL["red"]}"/>\n'
+        f'      <stop offset="1" stop-color="{PAL["gold"]}"/>\n'
+        f'    </linearGradient>\n'
+        f'    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">\n'
+        f'      <circle cx="2" cy="2" r="0.8" fill="{PAL["border"]}" opacity="0.5"/>\n'
+        f'    </pattern>\n'
+        f'  </defs>\n'
         f'  <style>\n'
-        f'    .title {{ font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: {PAL["ink"]}; }}\n'
-        f'    .label {{ font-family: "Inter", sans-serif; font-weight: 600; fill: {PAL["ink"]}; }}\n'
-        f'    .sub {{ font-family: "Inter", sans-serif; font-weight: 400; fill: {PAL["slate"]}; }}\n'
-        f'    .mono {{ font-family: "IBM Plex Mono", monospace; font-weight: 700; }}\n'
+        f'    .title {{ font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: {PAL["ink"]}; }}\n'
+        f'    .label {{ font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: {PAL["ink"]}; }}\n'
+        f'    .sub {{ font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: {PAL["slate"]}; }}\n'
+        f'    .mono {{ font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }}\n'
+        f'    .eyebrow {{ font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }}\n'
         f"  </style>\n"
-        f'  <rect x="0" y="0" width="{width}" height="{height}" rx="8" fill="{PAL["white"]}" stroke="{PAL["border"]}" stroke-width="1.2"/>\n'
+        # Card body: paper fill + dot grid + gold hairline border
+        f'  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="10" fill="{PAL["paper"]}"/>\n'
+        f'  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>\n'
+        f'  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="10" fill="none" stroke="{PAL["gold"]}" stroke-width="1" opacity="0.65"/>\n'
+        # Top laser accent bar
+        f'  <rect x="14" y="10" width="{width - 28}" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>\n'
+        # Brand eyebrow chip
+        f'  <text x="18" y="30" class="eyebrow" font-size="8" fill="{PAL["crimson"]}">THIR30</text>\n'
+        f'  <text x="{width - 18}" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="{PAL["gold"]}">2D VISUAL BLUEPRINT</text>\n'
+        f"{footer_html}"
         f"{body}\n"
         f"</svg>\n"
     )

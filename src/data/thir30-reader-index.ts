@@ -8,8 +8,8 @@ export const THIR30_CHAPTER_JUMPS: ReaderChapterJump[] = [
   { label: "System Blueprint", sublabel: "Loan Loop, MONEY LASER & Scorecard (pp. 5–8)", startPage: 5, toolHint: "tracker" },
   { label: "Week 1 · Financial Truth", sublabel: "Days 01–07 · Financial X-Ray (pp. 9–23)", startPage: 9, toolHint: "calculators" },
   { label: "Week 2 · Money Reset", sublabel: "Days 08–14 · AutoPay & 14d Challenge (pp. 24–39)", startPage: 24, toolHint: "tracker" },
-  { label: "Week 3 · Repayment Engine", sublabel: "Days 15–21 · Avalanche, KFS & Lender (pp. 40–57)", startPage: 40, toolHint: "calculators" },
-  { label: "Week 4 · Execution System", sublabel: "Days 22–30 · Surplus, CIBIL & 90d Plan (pp. 58–75)", startPage: 58, toolHint: "lender" },
+  { label: "Week 3 · Repayment Engine", sublabel: "Days 15–21 · Avalanche, KFS & Lender (pp. 40–56)", startPage: 40, toolHint: "calculators" },
+  { label: "Week 4 · Execution System", sublabel: "Days 22–30 · Surplus, CIBIL & 90d Plan (pp. 57–75)", startPage: 57, toolHint: "lender" },
   { label: "Printable 14-Sheet Toolkit", sublabel: "Master Trackers, Scripts & Helplines (pp. 76–90)", startPage: 76, toolHint: "lender" },
   { label: "Bonus · After the Last EMI", sublabel: "NDC, 30-Day Deeds Rule & Redirect (pp. 91–93)", startPage: 91, toolHint: "lender" },
 ];
@@ -58,15 +58,15 @@ export function getPageContext(pageNumber: number): PageContextInfo {
       suggestedTool: d === 11 ? "lender" : d === 13 || d === 14 ? "calculators" : "tracker",
     };
   }
-  if (p <= 57) {
+  if (p <= 56) {
     const dayMap: Record<number, number> = {
       40: 15, 41: 15,
       42: 16, 43: 16, 44: 16,
-      45: 17, 46: 17, 47: 17,
-      48: 18, 49: 18, 50: 18,
-      51: 19, 52: 19,
-      53: 20, 54: 20, 55: 20,
-      56: 21, 57: 21,
+      45: 17, 46: 17,
+      47: 18, 48: 18, 49: 18,
+      50: 19, 51: 19,
+      52: 20, 53: 20, 54: 20,
+      55: 21, 56: 21,
     };
     const d = dayMap[p] ?? 15;
     return {
@@ -78,13 +78,13 @@ export function getPageContext(pageNumber: number): PageContextInfo {
   }
   if (p <= 75) {
     const dayMap: Record<number, number> = {
-      58: 22, 59: 22,
-      60: 23, 61: 23,
-      62: 24, 63: 24,
-      64: 25, 65: 25,
-      66: 26, 67: 26,
-      68: 27, 69: 27,
-      70: 28, 71: 28,
+      57: 22, 58: 22,
+      59: 23, 60: 23,
+      61: 24, 62: 24,
+      63: 25, 64: 25,
+      65: 26, 66: 26,
+      67: 27, 68: 27,
+      69: 28, 70: 28, 71: 28,
       72: 29, 73: 29,
       74: 30, 75: 30,
     };

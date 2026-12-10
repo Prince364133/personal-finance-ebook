@@ -10,10 +10,12 @@ import {
   CalendarCheck,
   ChevronLeft,
   ChevronRight,
+  Clapperboard,
   Download,
   Layers,
   Lock,
   PhoneCall,
+  Sparkles,
   Volume2,
   VolumeX,
   X,
@@ -24,6 +26,7 @@ import {
   THIR30_TOTAL_PAGES,
 } from "@/data/thir30-reader-index";
 import { playDrawerOpenSound, playPageFlipSound } from "@/lib/thir30/page-sound";
+import { getVideoForPage, THIR30_VIDEOS } from "@/data/thir30-videos";
 import {
   Thir30ToolsDrawerContent,
   type ToolsDrawerTab,
@@ -51,6 +54,8 @@ export function Thir30FlipbookReader({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerTab, setDrawerTab] = useState<ToolsDrawerTab>("calculators");
   const [twoPageDesktop, setTwoPageDesktop] = useState(false);
+  const [videoOpen, setVideoOpen] = useState(false);
+  const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
 
   const pointerStartRef = useRef<{ x: number; y: number } | null>(null);
   const flipTimeoutRef = useRef<number | null>(null);
@@ -122,17 +127,18 @@ export function Thir30FlipbookReader({
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
-      if (drawerOpen && e.key === "Escape") {
-        setDrawerOpen(false);
+      if (e.key === "Escape") {
+        if (videoOpen) setVideoOpen(false);
+        else if (drawerOpen) setDrawerOpen(false);
         return;
       }
-      if (drawerOpen) return;
+      if (drawerOpen || videoOpen) return;
       if (e.key === "ArrowRight") turnPage(twoPageDesktop ? 2 : 1);
       else if (e.key === "ArrowLeft") turnPage(twoPageDesktop ? -2 : -1);
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [drawerOpen, turnPage, twoPageDesktop]);
+  }, [drawerOpen, videoOpen, turnPage, twoPageDesktop]);
 
   function openToolsBottomSheet(tab: ToolsDrawerTab) {
     setDrawerTab(tab);
@@ -176,6 +182,10 @@ export function Thir30FlipbookReader({
   }
 
   const ctxInfo = useMemo(() => getPageContext(currentPage), [currentPage]);
+  const pageVideo = useMemo(() => getVideoForPage(currentPage), [currentPage]);
+  const activeVideo =
+    THIR30_VIDEOS.find((v) => v.id === activeVideoId) ?? pageVideo;
+  const readProgress = Math.round((currentPage / THIR30_TOTAL_PAGES) * 100);
   const rightSpreadPage =
     twoPageDesktop && currentPage + 1 <= maxAllowedPage ? currentPage + 1 : null;
 
@@ -183,85 +193,135 @@ export function Thir30FlipbookReader({
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-[#1B1618] text-white select-none">
-      {/* TOP BAR AT TOP OF EBOOK — Tools, Calculators, Progress Tracker, Chapters & Sound */}
-      <header className="sticky top-0 z-30 border-b border-white/15 bg-[#252126]/95 px-3 py-2.5 backdrop-blur-md sm:px-5">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <Link
-              href={
-                mode === "verified_buyer" && sessionId
-                  ? `/thank-you?session_id=${encodeURIComponent(sessionId)}`
-                  : "/"
-              }
-              className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/20 bg-white/5 px-2.5 text-xs font-semibold text-white hover:bg-white/15"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">
-                {mode === "verified_buyer" ? "Thank-You Vault" : "THIR30 Home"}
-              </span>
-            </Link>
+      {/* TOP BAR — brand, reading progress, contextual tools */}
+      <header className="sticky top-0 z-30 border-b border-[#3A2E33]/60 bg-[#1B1618]/95 backdrop-blur-md">
+        {/* Reading progress beam */}
+        <div
+          aria-hidden="true"
+          className="h-[3px] w-full bg-gradient-to-r from-[#A30F2D] via-[#E63B50] to-[#B58A4A] transition-[width] duration-300"
+          style={{ width: `${readProgress}%` }}
+        />
+        <div className="px-3 py-2.5 sm:px-5">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-3">
+              <Link
+                href={
+                  mode === "verified_buyer" && sessionId
+                    ? `/thank-you?session_id=${encodeURIComponent(sessionId)}`
+                    : "/"
+                }
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-2.5 text-xs font-semibold text-white/90 transition hover:border-[#B58A4A]/60 hover:bg-white/10"
+              >
+                <ArrowLeft className="h-3.5 w-3.5 text-[#B58A4A]" />
+                <span className="hidden sm:inline">
+                  {mode === "verified_buyer" ? "Thank-You Vault" : "THIR30 Home"}
+                </span>
+              </Link>
 
-            <div className="flex flex-col">
-              <div className="flex items-center gap-2">
-                <span className="font-mono rounded bg-[#A30F2D] px-2 py-0.5 text-[10px] font-extrabold tracking-widest text-white">
-                  THIR30
-                </span>
-                <span className="font-mono text-xs font-bold text-white">
-                  Page {currentPage} / {THIR30_TOTAL_PAGES}
-                </span>
-                {mode === "free_sample" && (
-                  <span className="rounded bg-amber-400/20 px-1.5 py-0.5 text-[10px] font-bold text-amber-200">
-                    6p Sample
+              <div className="flex flex-col">
+                <div className="flex items-center gap-2">
+                  <span
+                    className="font-serif text-lg font-semibold leading-none tracking-tight text-[#F3EDE8]"
+                    style={{ fontFamily: "var(--font-newsreader), Georgia, serif" }}
+                  >
+                    THIR30
                   </span>
-                )}
+                  <span className="hidden text-[10px] font-medium uppercase tracking-[0.18em] text-[#B58A4A] sm:inline">
+                    Break the Debt Cycle
+                  </span>
+                  {mode === "free_sample" && (
+                    <span className="rounded-full border border-amber-300/40 bg-amber-400/15 px-2 py-0.5 text-[10px] font-bold text-amber-200">
+                      6p Sample
+                    </span>
+                  )}
+                </div>
+                <div className="mt-1 flex items-center gap-2">
+                  <span className="font-mono text-[11px] font-semibold text-white/85">
+                    p. {currentPage}<span className="text-white/40">/{THIR30_TOTAL_PAGES}</span>
+                  </span>
+                  <span className="text-[10px] text-white/40">·</span>
+                  <span className="truncate text-[11px] text-white/70">{ctxInfo.sectionLabel}</span>
+                </div>
               </div>
-              <span className="truncate text-[11px] text-white/75">{ctxInfo.sectionLabel}</span>
             </div>
-          </div>
 
-          {/* VALUE TOOL BUTTONS ON TOP OF THE EBOOK -> OPEN BOTTOM SHEET */}
-          <div className="flex flex-wrap items-center gap-1.5">
-            <button
-              type="button"
-              data-testid="reader-btn-calculators"
-              onClick={() => openToolsBottomSheet("calculators")}
-              className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[#E63B50] px-3 py-1.5 text-xs font-bold text-white shadow hover:bg-[#A30F2D]"
-            >
-              <Calculator className="h-3.5 w-3.5" />
-              <span>Calculators</span>
-            </button>
+            {/* VALUE TOOL BUTTONS — open bottom sheet */}
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                data-testid="reader-btn-calculators"
+                onClick={() => openToolsBottomSheet("calculators")}
+                className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold text-white shadow transition ${
+                  ctxInfo.suggestedTool === "calculators"
+                    ? "bg-[#E63B50] ring-2 ring-[#B58A4A]/70 hover:bg-[#A30F2D]"
+                    : "bg-[#A30F2D] hover:bg-[#E63B50]"
+                }`}
+              >
+                <Calculator className="h-3.5 w-3.5" />
+                <span>Calculators</span>
+                {ctxInfo.suggestedTool === "calculators" && (
+                  <Sparkles className="h-3 w-3 text-[#E9D9B8]" />
+                )}
+              </button>
 
-            <button
-              type="button"
-              data-testid="reader-btn-tracker"
-              onClick={() => openToolsBottomSheet("tracker")}
-              className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
-            >
-              <CalendarCheck className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">30-Day Tracker</span>
-              <span className="sm:hidden">Tracker</span>
-            </button>
+              <button
+                type="button"
+                data-testid="reader-btn-tracker"
+                onClick={() => openToolsBottomSheet("tracker")}
+                className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-bold text-white transition ${
+                  ctxInfo.suggestedTool === "tracker"
+                    ? "border-[#B58A4A]/70 bg-[#B58A4A]/20 hover:bg-[#B58A4A]/30"
+                    : "border-white/20 bg-white/5 hover:bg-white/15"
+                }`}
+              >
+                <CalendarCheck className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">30-Day Tracker</span>
+                <span className="sm:hidden">Tracker</span>
+                {ctxInfo.suggestedTool === "tracker" && (
+                  <Sparkles className="h-3 w-3 text-[#E9D9B8]" />
+                )}
+              </button>
 
-            <button
-              type="button"
-              data-testid="reader-btn-lender"
-              onClick={() => openToolsBottomSheet("lender")}
-              className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
-            >
-              <PhoneCall className="h-3.5 w-3.5" />
-              <span className="hidden md:inline">Lender Scripts &amp; Shield</span>
-              <span className="md:hidden">Scripts</span>
-            </button>
+              <button
+                type="button"
+                data-testid="reader-btn-lender"
+                onClick={() => openToolsBottomSheet("lender")}
+                className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-bold text-white transition ${
+                  ctxInfo.suggestedTool === "lender"
+                    ? "border-[#B58A4A]/70 bg-[#B58A4A]/20 hover:bg-[#B58A4A]/30"
+                    : "border-white/20 bg-white/5 hover:bg-white/15"
+                }`}
+              >
+                <PhoneCall className="h-3.5 w-3.5" />
+                <span className="hidden md:inline">Lender Scripts &amp; Shield</span>
+                <span className="md:hidden">Scripts</span>
+                {ctxInfo.suggestedTool === "lender" && (
+                  <Sparkles className="h-3 w-3 text-[#E9D9B8]" />
+                )}
+              </button>
 
-            <button
-              type="button"
-              data-testid="reader-btn-chapters"
-              onClick={() => openToolsBottomSheet("chapters")}
-              className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
-            >
-              <BookOpen className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Chapters</span>
-            </button>
+              <button
+                type="button"
+                data-testid="reader-btn-chapters"
+                onClick={() => openToolsBottomSheet("chapters")}
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-white/20 bg-white/5 px-2.5 py-1.5 text-xs font-bold text-white transition hover:bg-white/15"
+              >
+                <BookOpen className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Chapters</span>
+              </button>
+
+              {pageVideo && (
+                <button
+                  type="button"
+                  data-testid="reader-btn-video"
+                  onClick={() => setVideoOpen(true)}
+                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-[#B58A4A]/60 bg-gradient-to-r from-[#B58A4A]/25 to-[#E63B50]/20 px-3 py-1.5 text-xs font-bold text-[#E9D9B8] transition hover:from-[#B58A4A]/40 hover:to-[#E63B50]/30"
+                >
+                  <Clapperboard className="h-3.5 w-3.5" />
+                  <span className="hidden lg:inline">Watch Explainer</span>
+                  <span className="lg:hidden">Video</span>
+                </button>
+              )}
 
             <button
               type="button"
@@ -310,13 +370,14 @@ export function Thir30FlipbookReader({
               </a>
             )}
           </div>
+          </div>
         </div>
       </header>
 
       {/* INTERACTIVE 3D BOOK STAGE */}
       <main className="relative flex flex-1 flex-col items-center justify-center px-3 py-4 sm:px-6 sm:py-6">
         <p className="mb-2 text-center text-[11px] text-white/65">
-          Swipe left/right, drag the page edge, tap side arrows, or use keyboard ← → to flip pages with audio
+          Swipe or drag to flip · <span className="text-[#B58A4A]">{ctxInfo.sectionLabel}</span> · {readProgress}% read
         </p>
 
         <div
@@ -447,18 +508,24 @@ export function Thir30FlipbookReader({
         )}
 
         {/* Quick Page Scrubber Bar */}
-        <div className="mt-4 flex w-full max-w-xl items-center gap-3 px-2">
-          <span className="font-mono text-[11px] text-white/70">p.1</span>
-          <input
-            type="range"
-            min={1}
-            max={maxAllowedPage}
-            value={currentPage}
-            onChange={(e) => jumpDirectToPage(Number(e.target.value))}
-            aria-label="Page scrubber"
-            className="h-1.5 flex-1 cursor-pointer accent-[#E63B50]"
-          />
-          <span className="font-mono text-[11px] text-white/70">p.{maxAllowedPage}</span>
+        <div className="mt-4 w-full max-w-xl px-2">
+          <div className="mb-1 flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-white/50">
+            <span>{ctxInfo.sectionLabel}</span>
+            <span>{readProgress}%</span>
+          </div>
+          <div className="flex items-center gap-3">
+            <span className="font-mono text-[11px] text-white/70">p.1</span>
+            <input
+              type="range"
+              min={1}
+              max={maxAllowedPage}
+              value={currentPage}
+              onChange={(e) => jumpDirectToPage(Number(e.target.value))}
+              aria-label="Page scrubber"
+              className="h-1.5 flex-1 cursor-pointer accent-[#E63B50]"
+            />
+            <span className="font-mono text-[11px] text-white/70">p.{maxAllowedPage}</span>
+          </div>
         </div>
       </main>
 
@@ -504,6 +571,82 @@ export function Thir30FlipbookReader({
                 currentDay={ctxInfo.dayNumber}
                 onJumpToPage={jumpDirectToPage}
               />
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* VIDEO EXPLAINER MODAL */}
+      {videoOpen && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setVideoOpen(false);
+          }}
+        >
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-label="THIR30 Video Explainers"
+            data-testid="thir30-video-modal"
+            className="flex max-h-[88dvh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-[#B58A4A]/40 bg-[#1B1618] shadow-2xl"
+          >
+            <div className="flex items-center justify-between border-b border-white/10 px-4 py-3 sm:px-5">
+              <div>
+                <div className="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#B58A4A]">
+                  Animated Explainers · {activeVideo?.chapterLabel ?? "All Chapters"}
+                </div>
+                <h2 className="text-base font-bold text-white">
+                  {activeVideo?.title ?? "THIR30 Video Library"}
+                </h2>
+              </div>
+              <button
+                type="button"
+                aria-label="Close video modal"
+                onClick={() => setVideoOpen(false)}
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/15"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            <div className="flex-1 overflow-y-auto p-4 sm:p-5">
+              {activeVideo && (
+                <div className="mb-4 overflow-hidden rounded-xl border border-white/10 bg-black">
+                  <video
+                    key={activeVideo.id}
+                    src={activeVideo.src}
+                    controls
+                    autoPlay
+                    playsInline
+                    className="aspect-video w-full"
+                  />
+                  <p className="px-3 py-2 text-xs text-white/70">{activeVideo.description}</p>
+                </div>
+              )}
+
+              <div className="grid gap-2 sm:grid-cols-2">
+                {THIR30_VIDEOS.map((v) => (
+                  <button
+                    key={v.id}
+                    type="button"
+                    onClick={() => setActiveVideoId(v.id)}
+                    className={`rounded-xl border px-3 py-2.5 text-left transition ${
+                      activeVideo?.id === v.id
+                        ? "border-[#B58A4A]/70 bg-[#B58A4A]/15"
+                        : "border-white/10 bg-white/5 hover:bg-white/10"
+                    }`}
+                  >
+                    <div className="flex items-center gap-2 text-xs font-bold text-white">
+                      <Clapperboard className="h-3.5 w-3.5 text-[#B58A4A]" />
+                      {v.title}
+                    </div>
+                    <div className="mt-0.5 text-[10px] uppercase tracking-wider text-white/50">
+                      {v.chapterLabel}
+                    </div>
+                  </button>
+                ))}
+              </div>
             </div>
           </section>
         </div>

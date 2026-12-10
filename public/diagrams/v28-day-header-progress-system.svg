@@ -1,16 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 112" width="100%" role="img" aria-label="V-28 Daily Header and 30-Dot Orientation System">
   <title>V-28 Daily Header and 30-Dot Orientation System</title>
   <desc>Header strip component combining Week/Day badge, title, and a 30-dot visual milestone progress tracker.</desc>
+  <defs>
+    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A30F2D"/>
+      <stop offset="0.55" stop-color="#E63B50"/>
+      <stop offset="1" stop-color="#B58A4A"/>
+    </linearGradient>
+    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E3DCD8" opacity="0.5"/>
+    </pattern>
+  </defs>
   <style>
-    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
-    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
-    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
-    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+    .title { font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: #211B1D; }
+    .label { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: #211B1D; }
+    .sub { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: #5C5257; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }
+    .eyebrow { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }
   </style>
-  <rect x="0" y="0" width="720" height="112" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="718.5" height="110.5" rx="10" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="718.5" height="110.5" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="718.5" height="110.5" rx="10" fill="none" stroke="#B58A4A" stroke-width="1" opacity="0.65"/>
+  <rect x="14" y="10" width="692" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>
+  <text x="18" y="30" class="eyebrow" font-size="8" fill="#A30F2D">THIR30</text>
+  <text x="702" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="#B58A4A">2D VISUAL BLUEPRINT</text>
 
   <text x="360" y="24" text-anchor="middle" font-size="12" class="title">DAILY ORIENTATION HEADER SYSTEM (30-Day Progress Orientation)</text>
-  <rect x="24" y="42" width="672" height="52" rx="4" fill="#F6F5F7" stroke="#A30F2D" stroke-width="1.5"/>
+  <rect x="24" y="42" width="672" height="52" rx="4" fill="#F6F4F1" stroke="#A30F2D" stroke-width="1.5"/>
   <text x="38" y="60" font-size="9" class="mono" fill="#A30F2D">DAY 15 · WEEK 3 · REPAYMENT ENGINE</text>
   <text x="38" y="80" font-size="14" class="title">Understand Your Loan Types</text>
   <circle cx="536" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="547" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="558" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="569" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="580" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="591" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="602" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="613" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="624" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="635" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="646" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="657" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="668" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="679" cy="64" r="4" fill="#252126" stroke="#D7D2D9"/><circle cx="690" cy="64" r="4" fill="#E63B50" stroke="#D7D2D9"/><circle cx="536" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="547" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="558" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="569" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="580" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="591" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="602" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="613" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="624" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="635" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="646" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="657" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="668" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="679" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/><circle cx="690" cy="76" r="4" fill="#FFFFFF" stroke="#D7D2D9"/>

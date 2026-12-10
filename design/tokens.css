@@ -55,6 +55,42 @@
 }
 
 @font-face {
+  font-family: "Newsreader";
+  src: url("./fonts/newsreader-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("./fonts/newsreader-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./fonts/plus-jakarta-sans-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
   font-family: "IBM Plex Mono";
   src: url("./fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
   font-weight: 400;
@@ -110,13 +146,19 @@
 
 :root {
   --brand-crimson: #A30F2D;
+  --brand-crimson-deep: #6E1019;
   --brand-action-red: #E63B50;
-  --surface-blush: #FFF2F3;
-  --ink-primary: #252126;
-  --ink-secondary: #554F57;
+  --brand-gold: #B58A4A;
+  --brand-gold-light: #E9D9B8;
+  --surface-blush: #FDF1F2;
+  --surface-paper: #FDFBF7;
+  --surface-ink: #1B1618;
+  --ink-primary: #211B1D;
+  --ink-secondary: #5C5257;
   --surface-canvas: #FFFFFF;
-  --surface-muted: #F6F5F7;
-  --border-rule: #D7D2D9;
+  --surface-muted: #F6F4F1;
+  --border-rule: #E3DCD8;
+  --border-gold: #D9C9A8;
   --status-safe-green: #166534;
   --status-safe-bg: #ECFDF3;
   --status-warn-amber: #92400E;

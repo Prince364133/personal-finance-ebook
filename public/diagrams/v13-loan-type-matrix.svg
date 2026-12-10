@@ -1,24 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" width="100%" role="img" aria-label="V-13 Indian Loan Type Matrix">
   <title>V-13 Indian Loan Type Matrix</title>
   <desc>Seven-row comparison showing collateral status, typical APR band, and attack order across Indian loan categories.</desc>
+  <defs>
+    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A30F2D"/>
+      <stop offset="0.55" stop-color="#E63B50"/>
+      <stop offset="1" stop-color="#B58A4A"/>
+    </linearGradient>
+    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E3DCD8" opacity="0.5"/>
+    </pattern>
+  </defs>
   <style>
-    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
-    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
-    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
-    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+    .title { font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: #211B1D; }
+    .label { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: #211B1D; }
+    .sub { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: #5C5257; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }
+    .eyebrow { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }
   </style>
-  <rect x="0" y="0" width="720" height="274" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="718.5" height="272.5" rx="10" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="718.5" height="272.5" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="718.5" height="272.5" rx="10" fill="none" stroke="#B58A4A" stroke-width="1" opacity="0.65"/>
+  <rect x="14" y="10" width="692" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>
+  <text x="18" y="30" class="eyebrow" font-size="8" fill="#A30F2D">THIR30</text>
+  <text x="702" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="#B58A4A">2D VISUAL BLUEPRINT</text>
+  <line x1="18" y1="258" x2="702" y2="258" stroke="#E3DCD8" stroke-width="0.8"/>
+  <text x="18" y="268" class="eyebrow" font-size="7.5" fill="#5C5257">THIR30 · BREAK THE DEBT CYCLE</text>
+  <text x="702" y="268" text-anchor="end" class="eyebrow" font-size="7.5" fill="#5C5257">MONEY LASER WORKBOOK</text>
 
   <text x="360" y="26" text-anchor="middle" font-size="14" class="title">INDIAN LOAN-TYPE RISK &amp; PRIORITY MATRIX (Not All Debt Is Equal)</text>
   <text x="28" y="52" font-size="9.5" class="label">Product Category</text>
   <text x="225" y="52" font-size="9.5" class="label">Collateral</text>
   <text x="340" y="52" font-size="9.5" class="label">Typical APR Band</text>
   <text x="485" y="52" font-size="9.5" class="label">Attack Order</text>
-    <rect x="20" y="66" width="680" height="24" rx="3" fill="#FFF2F3"/>
+    <rect x="20" y="66" width="680" height="24" rx="3" fill="#FDF1F2"/>
   <text x="28" y="82" font-size="9.5" class="label">Credit Card Revolver</text>
   <text x="225" y="82" font-size="9" class="sub">Unsecured</text>
   <text x="340" y="82" font-size="9.5" class="mono">36%–45% APR</text>
-  <text x="485" y="82" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">P1 — Urgent (if current)</text>  <rect x="20" y="94" width="680" height="24" rx="3" fill="#FFF2F3"/>
+  <text x="485" y="82" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#A30F2D">P1 — Urgent (if current)</text>  <rect x="20" y="94" width="680" height="24" rx="3" fill="#FDF1F2"/>
   <text x="28" y="110" font-size="9.5" class="label">App / Consumer BNPL / Flat</text>
   <text x="225" y="110" font-size="9" class="sub">Unsecured</text>
   <text x="340" y="110" font-size="9.5" class="mono">18%–36% Eff.</text>
@@ -26,19 +45,19 @@
   <text x="28" y="138" font-size="9.5" class="label">Unsecured Personal Loan</text>
   <text x="225" y="138" font-size="9" class="sub">Unsecured</text>
   <text x="340" y="138" font-size="9.5" class="mono">12%–22% APR</text>
-  <text x="485" y="138" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#92400E">P2 — High Priority</text>  <rect x="20" y="150" width="680" height="24" rx="3" fill="#F6F5F7"/>
+  <text x="485" y="138" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#92400E">P2 — High Priority</text>  <rect x="20" y="150" width="680" height="24" rx="3" fill="#F6F4F1"/>
   <text x="28" y="166" font-size="9.5" class="label">Vehicle / Business Loan</text>
   <text x="225" y="166" font-size="9" class="sub">Secured/Hybrid</text>
   <text x="340" y="166" font-size="9.5" class="mono">9%–18% APR</text>
-  <text x="485" y="166" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">P2/P3 — Protect Asset</text>  <rect x="20" y="178" width="680" height="24" rx="3" fill="#F6F5F7"/>
+  <text x="485" y="166" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#211B1D">P2/P3 — Protect Asset</text>  <rect x="20" y="178" width="680" height="24" rx="3" fill="#F6F4F1"/>
   <text x="28" y="194" font-size="9.5" class="label">Education Loan</text>
   <text x="225" y="194" font-size="9" class="sub">Unsecured/Sec.</text>
   <text x="340" y="194" font-size="9.5" class="mono">8.5%–12% APR</text>
-  <text x="485" y="194" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#252126">P3 — Check Sec 80E w/ CA</text>  <rect x="20" y="206" width="680" height="24" rx="3" fill="#ECFDF3"/>
+  <text x="485" y="194" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#211B1D">P3 — Check Sec 80E w/ CA</text>  <rect x="20" y="206" width="680" height="24" rx="3" fill="#ECFDF3"/>
   <text x="28" y="222" font-size="9.5" class="label">Floating Home Loan</text>
   <text x="225" y="222" font-size="9" class="sub">Secured Asset</text>
   <text x="340" y="222" font-size="9.5" class="mono">8.2%–9.5% APR</text>
-  <text x="485" y="222" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">P4 — Steady Prepay After High APR</text>  <rect x="20" y="234" width="680" height="24" rx="3" fill="#FFF2F3"/>
+  <text x="485" y="222" font-size="9" font-family="Manrope,sans-serif" font-weight="800" fill="#166534">P4 — Steady Prepay After High APR</text>  <rect x="20" y="234" width="680" height="24" rx="3" fill="#FDF1F2"/>
   <text x="28" y="250" font-size="9.5" class="label">Informal / Overdue Arrears</text>
   <text x="225" y="250" font-size="9" class="sub">Legal/Social Risk</text>
   <text x="340" y="250" font-size="9.5" class="mono">Varies / Penalties</text>

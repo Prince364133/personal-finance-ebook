@@ -1,4 +1,4 @@
-export const META_PIXEL_ID = "1134798476127191";
+export const META_PIXEL_ID = "2433875367381455";
 
 export const META_PIXEL_IDS = [META_PIXEL_ID] as const;
 

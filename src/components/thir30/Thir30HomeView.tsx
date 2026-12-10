@@ -9,6 +9,7 @@ import {
   BookOpen,
   Calculator,
   Check,
+  Clapperboard,
   FileSpreadsheet,
   PhoneCall,
   Shield,
@@ -16,6 +17,7 @@ import {
   Target,
 } from "lucide-react";
 import { THIR30_OFFER } from "@/config/site";
+import { THIR30_VIDEOS } from "@/data/thir30-videos";
 import {
   THIR30_DAY30_OUTPUTS,
   THIR30_HONEST_FAQS,
@@ -223,6 +225,53 @@ export function Thir30HomeView() {
                 </div>
               ))}
             </div>
+          </div>
+        </Container>
+      </SectionWrapper>
+
+      {/* 4b. ANIMATED EXPLAINER VIDEOS */}
+      <SectionWrapper surface="canvas" spacing="default">
+        <Container className="max-w-6xl space-y-6">
+          <div className="text-center">
+            <Badge tone="gold">Animated Explainers · Inside the Flipbook Reader Too</Badge>
+            <h2 className="mt-3 font-serif text-[length:var(--text-h2)] font-semibold text-[var(--color-ink-primary)]">
+              See the System in Motion
+            </h2>
+            <p className="mx-auto mt-2 max-w-2xl text-sm text-[var(--color-ink-secondary)] sm:text-base">
+              Four short motion-graphics explainers — the same ones wired into the reader&apos;s
+              &ldquo;Watch Explainer&rdquo; button on relevant pages.
+            </p>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2">
+            {THIR30_VIDEOS.map((v) => (
+              <figure
+                key={v.id}
+                className="overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-border-subtle)] bg-[var(--color-surface-ink,#1B1618)] shadow-[var(--shadow-card)]"
+              >
+                <video
+                  src={v.src}
+                  controls
+                  preload="metadata"
+                  playsInline
+                  className="aspect-video w-full bg-black"
+                />
+                <figcaption className="flex items-start gap-3 px-4 py-3.5">
+                  <Clapperboard className="mt-0.5 h-4 w-4 shrink-0 text-[var(--color-accent-gold)]" />
+                  <div>
+                    <div className="font-serif text-base font-semibold text-white">
+                      {v.title}
+                    </div>
+                    <div className="mt-0.5 text-xs leading-relaxed text-white/65">
+                      {v.description}
+                    </div>
+                    <div className="mt-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--color-accent-gold-light,#E9D9B8)]">
+                      {v.chapterLabel}
+                    </div>
+                  </div>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </Container>
       </SectionWrapper>

@@ -1,25 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="100%" role="img" aria-label="V-04 Debt Repayment Ratio (DRR) Gauge">
   <title>V-04 Debt Repayment Ratio (DRR) Gauge</title>
   <desc>Segmented horizontal stress gauge from 0 to 100 percent marking Rohan at 13.5 percent and Deepak at 53.8 percent.</desc>
+  <defs>
+    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A30F2D"/>
+      <stop offset="0.55" stop-color="#E63B50"/>
+      <stop offset="1" stop-color="#B58A4A"/>
+    </linearGradient>
+    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E3DCD8" opacity="0.5"/>
+    </pattern>
+  </defs>
   <style>
-    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
-    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
-    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
-    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+    .title { font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: #211B1D; }
+    .label { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: #211B1D; }
+    .sub { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: #5C5257; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }
+    .eyebrow { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }
   </style>
-  <rect x="0" y="0" width="720" height="210" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="718.5" height="208.5" rx="10" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="718.5" height="208.5" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="718.5" height="208.5" rx="10" fill="none" stroke="#B58A4A" stroke-width="1" opacity="0.65"/>
+  <rect x="14" y="10" width="692" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>
+  <text x="18" y="30" class="eyebrow" font-size="8" fill="#A30F2D">THIR30</text>
+  <text x="702" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="#B58A4A">2D VISUAL BLUEPRINT</text>
+  <line x1="18" y1="194" x2="702" y2="194" stroke="#E3DCD8" stroke-width="0.8"/>
+  <text x="18" y="204" class="eyebrow" font-size="7.5" fill="#5C5257">THIR30 · BREAK THE DEBT CYCLE</text>
+  <text x="702" y="204" text-anchor="end" class="eyebrow" font-size="7.5" fill="#5C5257">MONEY LASER WORKBOOK</text>
 
   <text x="360" y="28" text-anchor="middle" font-size="14" class="title">DEBT REPAYMENT RATIO (DRR %) — TRACKING INDICATOR</text>
   <text x="360" y="45" text-anchor="middle" font-size="9.5" class="sub">Practical cash-flow gauge &amp; bank underwriting norm (NOT a universal RBI statutory prohibition)</text>
 
   <!-- Segmented Bar (width 600: x=60 to 660, i.e., 6px per 1%) -->
   <rect x="60" y="88" width="180" height="30" fill="#ECFDF3" stroke="#166534" stroke-width="1.2"/>
-  <rect x="240" y="88" width="60" height="30" fill="#F6F5F7" stroke="#554F57" stroke-width="1.2"/>
+  <rect x="240" y="88" width="60" height="30" fill="#F6F4F1" stroke="#5C5257" stroke-width="1.2"/>
   <rect x="300" y="88" width="60" height="30" fill="#FEF3C7" stroke="#92400E" stroke-width="1.2"/>
-  <rect x="360" y="88" width="300" height="30" fill="#FFF2F3" stroke="#A30F2D" stroke-width="1.5"/>
+  <rect x="360" y="88" width="300" height="30" fill="#FDF1F2" stroke="#A30F2D" stroke-width="1.5"/>
 
   <text x="150" y="107" text-anchor="middle" font-size="10" class="mono" fill="#166534">0–30% COMFORTABLE</text>
-  <text x="270" y="107" text-anchor="middle" font-size="9" class="mono" fill="#252126">30–40%</text>
+  <text x="270" y="107" text-anchor="middle" font-size="9" class="mono" fill="#211B1D">30–40%</text>
   <text x="330" y="107" text-anchor="middle" font-size="9" class="mono" fill="#92400E">40–50%</text>
   <text x="510" y="107" text-anchor="middle" font-size="10" class="mono" fill="#A30F2D">&gt;50% HIGH CASH STRESS ZONE</text>
 
@@ -28,7 +47,7 @@
   <line x1="141" y1="74" x2="141" y2="124" stroke="#166534" stroke-width="2"/>
   <text x="141" y="68" text-anchor="middle" font-size="9.5" class="mono" fill="#166534">Rohan 13.5%</text>
   <!-- 40% benchmark -> x = 300 -->
-  <line x1="300" y1="122" x2="300" y2="148" stroke="#252126" stroke-width="1.5"/>
+  <line x1="300" y1="122" x2="300" y2="148" stroke="#211B1D" stroke-width="1.5"/>
   <text x="292" y="162" text-anchor="end" font-size="9" class="mono">40% Baseline</text>
   <!-- 53.8% -> x = 60 + 322.8 = 383 -->
   <line x1="383" y1="70" x2="383" y2="126" stroke="#A30F2D" stroke-width="2.5"/>

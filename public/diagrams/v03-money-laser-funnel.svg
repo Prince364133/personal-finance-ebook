@@ -1,34 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="100%" role="img" aria-label="V-03 The MONEY LASER System Funnel">
   <title>V-03 The MONEY LASER System Funnel</title>
   <desc>Prism diagram converging scattered spending leaks and spread-out debt payments through five focused stages onto Priority Target Debt #1.</desc>
+  <defs>
+    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A30F2D"/>
+      <stop offset="0.55" stop-color="#E63B50"/>
+      <stop offset="1" stop-color="#B58A4A"/>
+    </linearGradient>
+    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E3DCD8" opacity="0.5"/>
+    </pattern>
+  </defs>
   <style>
-    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
-    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
-    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
-    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+    .title { font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: #211B1D; }
+    .label { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: #211B1D; }
+    .sub { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: #5C5257; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }
+    .eyebrow { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }
   </style>
-  <rect x="0" y="0" width="720" height="232" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="718.5" height="230.5" rx="10" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="718.5" height="230.5" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="718.5" height="230.5" rx="10" fill="none" stroke="#B58A4A" stroke-width="1" opacity="0.65"/>
+  <rect x="14" y="10" width="692" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>
+  <text x="18" y="30" class="eyebrow" font-size="8" fill="#A30F2D">THIR30</text>
+  <text x="702" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="#B58A4A">2D VISUAL BLUEPRINT</text>
+  <line x1="18" y1="216" x2="702" y2="216" stroke="#E3DCD8" stroke-width="0.8"/>
+  <text x="18" y="226" class="eyebrow" font-size="7.5" fill="#5C5257">THIR30 · BREAK THE DEBT CYCLE</text>
+  <text x="702" y="226" text-anchor="end" class="eyebrow" font-size="7.5" fill="#5C5257">MONEY LASER WORKBOOK</text>
 
   <text x="360" y="28" text-anchor="middle" font-size="14" class="title">THE MONEY LASER SYSTEM — Focus Beats Scattered Payments</text>
   <!-- Scattered inputs -->
-  <rect x="22" y="64" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <rect x="22" y="64" width="160" height="32" rx="5" fill="#F6F4F1" stroke="#E3DCD8" stroke-dasharray="4 3"/>
   <text x="102" y="84" text-anchor="middle" font-size="9.5" class="sub">Unaligned Extra EMI Spreads</text>
-  <rect x="22" y="114" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <rect x="22" y="114" width="160" height="32" rx="5" fill="#F6F4F1" stroke="#E3DCD8" stroke-dasharray="4 3"/>
   <text x="102" y="134" text-anchor="middle" font-size="9.5" class="sub">Silent UPI &amp; OTT Leaks</text>
-  <rect x="22" y="164" width="160" height="32" rx="5" fill="#F6F5F7" stroke="#D7D2D9" stroke-dasharray="4 3"/>
+  <rect x="22" y="164" width="160" height="32" rx="5" fill="#F6F4F1" stroke="#E3DCD8" stroke-dasharray="4 3"/>
   <text x="102" y="184" text-anchor="middle" font-size="9.5" class="sub">Emotional Late-Night Buys</text>
 
   <!-- Converging lines -->
-  <line x1="182" y1="80" x2="232" y2="122" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
-  <line x1="182" y1="130" x2="232" y2="130" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
-  <line x1="182" y1="180" x2="232" y2="138" stroke="#554F57" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="182" y1="80" x2="232" y2="122" stroke="#5C5257" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="182" y1="130" x2="232" y2="130" stroke="#5C5257" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="182" y1="180" x2="232" y2="138" stroke="#5C5257" stroke-width="2" stroke-dasharray="4 3"/>
 
   <!-- Focusing Prism -->
-  <polygon points="232,58 432,86 432,174 232,202" fill="#A30F2D" stroke="#252126" stroke-width="1.5"/>
+  <polygon points="232,58 432,86 432,174 232,202" fill="#A30F2D" stroke="#211B1D" stroke-width="1.5"/>
   <text x="332" y="106" text-anchor="middle" font-size="11.5" font-family="Manrope,sans-serif" font-weight="800" fill="#FFFFFF">5-STAGE LASER ENGINE</text>
-  <text x="332" y="125" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">1. DISCOVER · 2. CONTROL</text>
-  <text x="332" y="141" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">3. STRATEGISE · 4. EXECUTE</text>
-  <text x="332" y="157" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FFF2F3">5. STAY CONSISTENT</text>
+  <text x="332" y="125" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FDF1F2">1. DISCOVER · 2. CONTROL</text>
+  <text x="332" y="141" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FDF1F2">3. STRATEGISE · 4. EXECUTE</text>
+  <text x="332" y="157" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono,monospace" fill="#FDF1F2">5. STAY CONSISTENT</text>
 
   <!-- Laser Beam Output -->
   <rect x="432" y="114" width="54" height="32" fill="#E63B50"/>

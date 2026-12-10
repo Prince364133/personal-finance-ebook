@@ -1,13 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 238" width="100%" role="img" aria-label="V-16 Home Loan Amortisation Interest vs Principal Split">
   <title>V-16 Home Loan Amortisation Interest vs Principal Split</title>
   <desc>Stacked bars comparing Year 1 where 78.3 percent of EMIs go to interest versus mid and final years where principal dominates.</desc>
+  <defs>
+    <linearGradient id="thir30-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A30F2D"/>
+      <stop offset="0.55" stop-color="#E63B50"/>
+      <stop offset="1" stop-color="#B58A4A"/>
+    </linearGradient>
+    <pattern id="thir30-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#E3DCD8" opacity="0.5"/>
+    </pattern>
+  </defs>
   <style>
-    .title { font-family: "Manrope", Inter, sans-serif; font-weight: 800; fill: #252126; }
-    .label { font-family: "Inter", sans-serif; font-weight: 600; fill: #252126; }
-    .sub { font-family: "Inter", sans-serif; font-weight: 400; fill: #554F57; }
-    .mono { font-family: "IBM Plex Mono", monospace; font-weight: 700; }
+    .title { font-family: "Newsreader", "Manrope", Inter, sans-serif; font-weight: 700; fill: #211B1D; }
+    .label { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 600; fill: #211B1D; }
+    .sub { font-family: "Inter", "Plus Jakarta Sans", sans-serif; font-weight: 400; fill: #5C5257; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", monospace; font-weight: 700; }
+    .eyebrow { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; letter-spacing: 0.12em; }
   </style>
-  <rect x="0" y="0" width="720" height="238" rx="8" fill="#FFFFFF" stroke="#D7D2D9" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="718.5" height="236.5" rx="10" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="718.5" height="236.5" rx="10" fill="url(#thir30-dots)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="718.5" height="236.5" rx="10" fill="none" stroke="#B58A4A" stroke-width="1" opacity="0.65"/>
+  <rect x="14" y="10" width="692" height="2.4" rx="1.2" fill="url(#thir30-accent)"/>
+  <text x="18" y="30" class="eyebrow" font-size="8" fill="#A30F2D">THIR30</text>
+  <text x="702" y="30" text-anchor="end" class="eyebrow" font-size="8" fill="#B58A4A">2D VISUAL BLUEPRINT</text>
+  <line x1="18" y1="222" x2="702" y2="222" stroke="#E3DCD8" stroke-width="0.8"/>
+  <text x="18" y="232" class="eyebrow" font-size="7.5" fill="#5C5257">THIR30 · BREAK THE DEBT CYCLE</text>
+  <text x="702" y="232" text-anchor="end" class="eyebrow" font-size="7.5" fill="#5C5257">MONEY LASER WORKBOOK</text>
 
   <text x="360" y="26" text-anchor="middle" font-size="14" class="title">WHY YEAR-1 EMIs BARELY DENT PRINCIPAL [Illustrative: ₹25L Home Loan @ 8.75%]</text>
   <text x="360" y="42" text-anchor="middle" font-size="9.5" class="sub">Monthly EMI = ₹23,022 • Annual Cash Paid = ₹2,76,267/year • Interest calculates monthly on remaining balance</text>
@@ -32,6 +51,6 @@
   <rect x="201" y="170" width="494" height="28" fill="#166534"/>
   <text x="448" y="188" text-anchor="middle" font-size="10" class="mono" fill="#FFFFFF">Principal: ~95% of Every Rupee Retires Loan</text>
 
-  <text x="360" y="220" text-anchor="middle" font-size="9.5" class="mono" fill="#252126">Key Rule: True Principal Reduction = Opening Balance − Closing Balance (NOT Sum of EMIs Paid)</text>
+  <text x="360" y="220" text-anchor="middle" font-size="9.5" class="mono" fill="#211B1D">Key Rule: True Principal Reduction = Opening Balance − Closing Balance (NOT Sum of EMIs Paid)</text>
 
 </svg>

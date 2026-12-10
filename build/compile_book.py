@@ -62,6 +62,7 @@ def render_svg_embed(svg_name: str, caption: str) -> str:
     svg_raw = svg_path.read_text(encoding="utf-8")
     return (
         '<div class="visual-frame avoid-break">\n'
+        '  <span class="visual-tag">2D Blueprint</span>\n'
         f"  {svg_raw}\n"
         f'  <p class="visual-caption">{inline_md(caption)}</p>\n'
         "</div>"
@@ -282,7 +283,7 @@ def render_day_chapter(day_path: Path) -> tuple[dict[str, str], str]:
     )
 
     header_html = f"""
-    <div class="day-header" id="day{day_num:02d}">
+    <div class="day-header" id="day{day_num:02d}" data-day="{day_num:02d}">
       <div>
         <span class="day-eyebrow">DAY {day_num:02d} · WEEK {week_num} · {html.escape(week_theme)}</span>
         <h1 class="day-title">{html.escape(title)}</h1>
@@ -451,8 +452,9 @@ def main() -> None:
       <span class="cover-kicker">THIR30 &middot; COMPLETE INDIA DIGITAL WORKBOOK (&#8377;199 EDITION)</span>
       <h1 class="cover-title">THIR30:<br/><span class="cover-accent">Break the Debt Cycle</span></h1>
       <p class="cover-sub">The 30-Day Money Laser System &middot; 30 days. 30 actions. One smarter repayment plan.</p>
+      <div class="cover-foil" aria-hidden="true"><span>Money Laser Edition</span></div>
 
-      <div style="margin-top:9mm;" class="grid-2">
+      <div style="margin-top:8mm;" class="grid-2">
         <div class="stat-card">
           <div class="stat-big">30 Days</div>
           <div style="font-size:9.5pt;color:var(--ink-secondary);">15–20 minutes a day &middot; 1 lesson, 1 blueprint &amp; 1 written number daily</div>
@@ -479,7 +481,7 @@ def main() -> None:
       <div class="lesson-card">
         <p><strong>Honest Scope Promise:</strong> You will not erase a multi-year home loan in 30 days. In 30 days you <em>will</em> map every rupee owed, cut silent cash leaks, protect essentials first, know which loan comes first under Indian KFS rules, and run a 90-day repayment plan.</p>
       </div>
-      <p style="margin:4mm 0 0 0;font-size:8.5pt;color:var(--ink-secondary);">
+      <p style="margin:4mm 0 0 0;font-size:8.5pt;color:rgba(245,239,234,0.72);">
         <strong>India Edition (&#8377;)</strong> &bull; Verified Decimal Math &amp; 28 Custom 2D Diagrams &bull; Companion Workbook Included (<span class="mono">THIR30_Companion_Calculators.xlsx</span>)
       </p>
     </div>

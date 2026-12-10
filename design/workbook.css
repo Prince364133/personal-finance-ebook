@@ -1,4 +1,9 @@
-/* THIR30 A4 Paged Media Stylesheet (Print + Screen PDF) */
+/* ==========================================================================
+   THIR30 A4 Paged Media Stylesheet — "Ink & Laser" Editorial Redesign
+   Serif display (Newsreader) + grotesk labels (Plus Jakarta Sans) +
+   mono figures (IBM Plex Mono). Signature element: the MONEY LASER rule —
+   a crimson→gold beam that marks every section entrance.
+   ========================================================================== */
 
 * {
   box-sizing: border-box;
@@ -8,31 +13,49 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: var(--surface-canvas);
+  background: var(--surface-paper);
   color: var(--ink-primary);
-  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
   font-size: 10pt;
-  line-height: 1.42;
+  line-height: 1.46;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
 
 @page {
   size: A4 portrait;
-  margin: 15mm 14mm 15mm 14mm;
+  margin: 14mm 13mm 14mm 13mm;
 }
 
 @page :first {
-  margin: 14mm 16mm 14mm 16mm;
+  margin: 13mm 15mm 13mm 15mm;
 }
 
 h1,
 h2,
 h3,
+h4,
+h5,
 .font-display {
-  font-family: "Manrope", "Inter", system-ui, sans-serif;
+  font-family: "Newsreader", Georgia, serif;
   color: var(--ink-primary);
   margin: 0;
+}
+
+/* Grotesk labels & eyebrows */
+.day-eyebrow,
+.cover-kicker,
+.progress-dots-label,
+.block-num,
+.tag-illustrative,
+.visual-tag,
+.eyebrow,
+.mono,
+.num,
+td.num,
+th.num,
+.formula-pill {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
 }
 
 .mono,
@@ -40,8 +63,35 @@ h3,
 td.num,
 th.num,
 .formula-pill {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
+}
+
+.formula-pill,
+.stat-big,
+.result-line {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* The MONEY LASER rule — signature divider */
+.laser-rule {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  margin: 1mm 0 2.5mm 0;
+}
+.laser-rule::before,
+.laser-rule::after {
+  content: "";
+  height: 0.6mm;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--brand-crimson) 18%, var(--brand-gold) 82%, transparent);
+}
+.laser-rule i {
+  width: 2.2mm;
+  height: 2.2mm;
+  background: var(--brand-crimson);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 0.8mm rgba(179, 138, 74, 0.25);
 }
 
 .page-break {
@@ -54,114 +104,244 @@ th.num,
   page-break-inside: avoid;
 }
 
-/* Cover & Title System */
+/* ==========================================================================
+   Cover — deep-ink title page with laser beam + gold foil rules
+   ========================================================================== */
 .cover-page {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 244mm;
-  padding: 11mm;
-  border: 2.5px solid var(--brand-crimson);
-  border-radius: 6px;
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFF8F8 72%, #FFF2F3 100%);
+  min-height: 246mm;
+  padding: 12mm 13mm;
+  border-radius: 8px;
+  background:
+    radial-gradient(120% 70% at 85% -10%, rgba(230, 59, 80, 0.28) 0%, transparent 55%),
+    radial-gradient(90% 60% at -10% 110%, rgba(181, 138, 74, 0.16) 0%, transparent 50%),
+    linear-gradient(165deg, #241B1E 0%, #1B1618 55%, #140F11 100%);
+  color: #F5EFEA;
+  overflow: hidden;
+}
+
+/* Faint laser grid backdrop */
+.cover-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 8mm 8mm;
+  pointer-events: none;
+}
+
+/* Diagonal MONEY LASER beam */
+.cover-page::after {
+  content: "";
+  position: absolute;
+  top: -30%;
+  right: -12%;
+  width: 130mm;
+  height: 8mm;
+  background: linear-gradient(90deg, transparent, rgba(230, 59, 80, 0.55) 30%, rgba(233, 217, 184, 0.85) 50%, rgba(230, 59, 80, 0.55) 70%, transparent);
+  transform: rotate(-24deg);
+  filter: blur(0.4mm);
+  pointer-events: none;
+}
+
+.cover-page > * {
+  position: relative;
+  z-index: 1;
 }
 
 .cover-kicker {
   display: inline-block;
-  padding: 4px 10px;
-  border-radius: 4px;
-  background: var(--brand-crimson);
-  color: #FFFFFF;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 8.5pt;
+  align-self: flex-start;
+  padding: 2.6mm 5mm;
+  border-radius: 99px;
+  border: 0.5px solid rgba(233, 217, 184, 0.55);
+  background: rgba(230, 59, 80, 0.16);
+  color: var(--brand-gold-light);
+  font-size: 8pt;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
 .cover-title {
-  margin-top: 8mm;
-  font-size: 32pt;
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-  color: var(--ink-primary);
+  margin-top: 10mm;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 44pt;
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  color: #FBF6F0;
 }
 
 .cover-accent {
-  color: var(--brand-crimson);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(100deg, #E9D9B8 10%, #E63B50 55%, #E9D9B8 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .cover-sub {
-  margin-top: 4mm;
-  font-size: 13pt;
-  font-weight: 600;
-  color: var(--ink-secondary);
-  max-width: 142mm;
+  margin-top: 5mm;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 13.5pt;
+  font-style: italic;
+  font-weight: 400;
+  color: rgba(245, 239, 234, 0.82);
+  max-width: 140mm;
 }
 
-/* Day Header Bar */
+.cover-foil {
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+  margin-top: 7mm;
+}
+.cover-foil::before,
+.cover-foil::after {
+  content: "";
+  height: 0.5px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--brand-gold) 30%, var(--brand-gold) 70%, transparent);
+}
+.cover-foil span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brand-gold-light);
+}
+
+/* Stat cards on dark cover */
+.cover-page .stat-card {
+  border: 0.6px solid rgba(233, 217, 184, 0.28);
+  border-radius: 8px;
+  padding: 4mm;
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: none;
+}
+.cover-page .stat-big {
+  font-size: 17pt;
+  font-weight: 700;
+  color: var(--brand-gold-light);
+}
+.cover-page .stat-card > div:last-child {
+  color: rgba(245, 239, 234, 0.78) !important;
+}
+
+.cover-page .lesson-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-left-color: var(--brand-gold);
+  color: rgba(245, 239, 234, 0.88);
+}
+.cover-page .lesson-card strong {
+  color: var(--brand-gold-light);
+}
+.cover-page .mono {
+  color: var(--brand-gold-light);
+}
+
+/* ==========================================================================
+   Day / Chapter Header — editorial opener with ghost numeral
+   ========================================================================== */
 .day-header {
+  position: relative;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
   gap: 8mm;
-  border-bottom: 2.5px solid var(--brand-crimson);
-  padding-bottom: 2.5mm;
-  margin-bottom: 3.5mm;
+  padding: 2.4mm 5mm 2mm 5mm;
+  margin-bottom: 2.8mm;
+  border-radius: 8px;
+  background: linear-gradient(120deg, var(--surface-blush) 0%, var(--surface-paper) 70%);
+  border: 0.6px solid var(--border-gold);
+  overflow: hidden;
+}
+
+/* Oversized ghost day number */
+.day-header::before {
+  content: attr(data-day);
+  position: absolute;
+  right: 4mm;
+  top: -6mm;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 52pt;
+  font-weight: 600;
+  font-style: italic;
+  color: rgba(163, 15, 45, 0.09);
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* Laser beam accent on chapter opener */
+.day-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1.4mm;
+  background: linear-gradient(180deg, var(--brand-crimson), var(--brand-gold));
 }
 
 .day-eyebrow {
   display: inline-block;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 8.5pt;
+  font-size: 7.6pt;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  color: var(--brand-crimson);
+  letter-spacing: 0.16em;
+  color: var(--brand-gold);
   text-transform: uppercase;
-  margin-bottom: 1.5mm;
+  margin-bottom: 1.8mm;
 }
 
 .day-title {
-  font-size: 20pt;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  font-size: 19pt;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
 }
 
 .day-hook {
-  margin: 1.5mm 0 0 0;
+  margin: 1.2mm 0 0 0;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 10.5pt;
-  color: var(--ink-secondary);
   font-style: italic;
+  color: var(--ink-secondary);
 }
 
 .progress-dots {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 1.5mm;
+  gap: 1.8mm;
   shrink: 0;
 }
 
 .progress-dots-label {
-  font-family: "IBM Plex Mono", monospace;
   font-size: 8pt;
   font-weight: 700;
-  color: var(--ink-secondary);
+  letter-spacing: 0.08em;
+  color: var(--brand-crimson);
 }
 
 .dot-strip {
   display: grid;
-  grid-template-columns: repeat(15, 3.2mm);
-  gap: 1mm;
+  grid-template-columns: repeat(15, 3.4mm);
+  gap: 1.1mm;
 }
 
 .dot {
-  width: 3mm;
-  height: 3mm;
-  border-radius: 50%;
-  border: 1px solid var(--border-rule);
+  width: 2.8mm;
+  height: 2.8mm;
+  border-radius: 1.4mm;
+  border: 0.5px solid var(--border-rule);
   background: #FFFFFF;
 }
 
@@ -173,71 +353,98 @@ th.num,
 .dot.current {
   background: var(--brand-action-red);
   border-color: var(--brand-crimson);
+  box-shadow: 0 0 0 1mm rgba(230, 59, 80, 0.18);
 }
 
 /* Numbered Block Titles */
 .block-section {
-  margin-bottom: 3.2mm;
+  margin-bottom: 2.4mm;
 }
 
 .block-heading {
   display: flex;
   align-items: center;
-  gap: 2.5mm;
-  font-size: 11.2pt;
+  gap: 2.8mm;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 10pt;
   font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   color: var(--brand-crimson);
-  margin-bottom: 1.5mm;
+  margin-bottom: 2mm;
+  padding-bottom: 1.4mm;
+  border-bottom: 0.6px solid var(--border-gold);
 }
 
 .block-num {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 5.5mm;
-  height: 5.5mm;
-  border-radius: 3px;
-  background: var(--brand-crimson);
+  width: 6mm;
+  height: 6mm;
+  border-radius: 4px;
+  background: linear-gradient(140deg, var(--brand-crimson), var(--brand-crimson-deep));
   color: #FFFFFF;
-  font-family: "IBM Plex Mono", monospace;
   font-size: 8.5pt;
   font-weight: 700;
 }
 
 .lesson-card {
   padding: 3mm 4mm;
-  border-left: 3.5px solid var(--brand-crimson);
-  background: var(--surface-blush);
-  border-radius: 0 5px 5px 0;
+  border-left: 1.2mm solid var(--brand-crimson);
+  background: linear-gradient(90deg, var(--surface-blush), var(--surface-paper) 65%);
+  border-radius: 0 6px 6px 0;
   font-size: 10pt;
 }
 
 .lesson-card p {
-  margin: 0 0 2.5mm 0;
+  margin: 0 0 1.6mm 0;
 }
 
 .lesson-card p:last-child {
   margin-bottom: 0;
 }
 
+.lesson-card strong {
+  color: var(--brand-crimson-deep);
+}
+
 .formula-pill {
   display: inline-block;
   margin-top: 2mm;
-  padding: 2mm 3mm;
-  background: #FFFFFF;
-  border: 1px solid var(--brand-crimson);
-  border-radius: 4px;
+  padding: 2mm 3.5mm;
+  background: var(--surface-ink);
+  border-radius: 5px;
   font-size: 9.5pt;
   font-weight: 700;
-  color: var(--ink-primary);
+  color: var(--brand-gold-light);
 }
 
-/* Visual Frame */
+/* ==========================================================================
+   Visual Frame — paper card with gold hairline + blueprint tag
+   ========================================================================== */
 .visual-frame {
-  border: 1px solid var(--border-rule);
-  border-radius: 6px;
-  padding: 2.5mm;
-  background: #FFFFFF;
+  position: relative;
+  border: 0.6px solid var(--border-gold);
+  border-radius: 8px;
+  padding: 2.6mm 2.6mm 2.2mm 2.6mm;
+  background:
+    linear-gradient(180deg, var(--surface-paper) 0%, #FFFFFF 30%),
+    var(--surface-paper);
+}
+
+.visual-tag {
+  position: absolute;
+  top: -2.4mm;
+  left: 4mm;
+  padding: 0.8mm 3mm;
+  border-radius: 99px;
+  background: var(--brand-crimson);
+  color: #FFFFFF;
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .visual-frame svg {
@@ -245,29 +452,32 @@ th.num,
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 54mm;
-  margin: 0 auto;
+  max-height: 50mm;
+  margin: 1.5mm auto 0 auto;
 }
 
 .stacked-dual-visual {
   display: flex;
   flex-direction: column;
-  gap: 2mm;
+  gap: 2.5mm;
 }
 
 .stacked-dual-visual .visual-frame {
-  padding: 1.8mm;
+  padding: 2.2mm;
 }
 
 .stacked-dual-visual .visual-frame svg {
-  max-height: 36mm;
+  max-height: 34mm;
 }
 
 .visual-caption {
   margin: 2mm 0 0 0;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 9.5pt;
+  font-style: italic;
   color: var(--ink-secondary);
   text-align: center;
+  padding: 0 4mm;
 }
 
 /* Mission Steps */
@@ -277,36 +487,48 @@ th.num,
 }
 
 .mission-list li {
-  margin-bottom: 1.5mm;
+  margin-bottom: 1.6mm;
 }
 
-/* Print-Safe Worksheet Tables (>= 8.2mm input height, natural fit <= 182mm) */
+.mission-list li::marker {
+  color: var(--brand-crimson);
+  font-weight: 700;
+}
+
+/* Print-Safe Worksheet Tables */
 table.worksheet {
   width: 100%;
   max-width: 100%;
   table-layout: auto;
   overflow-wrap: anywhere;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 9pt;
   margin-top: 1.2mm;
+  border: 0.6px solid var(--border-rule);
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 table.worksheet th {
-  background: var(--ink-primary);
-  color: #FFFFFF;
-  font-family: "Manrope", sans-serif;
+  background: var(--surface-ink);
+  color: var(--brand-gold-light);
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 700;
   text-align: left;
-  padding: 1.8mm 2mm;
-  border: 1px solid var(--ink-primary);
-  font-size: 8.8pt;
+  padding: 1.6mm 2.2mm;
+  border-bottom: 0.8px solid var(--brand-gold);
+  font-size: 8.4pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 table.worksheet td {
-  border: 1px solid var(--border-rule);
-  padding: 1.6mm 2mm;
-  height: 8.4mm;
+  border-top: 0.5px solid var(--border-rule);
+  padding: 1.5mm 2.2mm;
+  height: 8.0mm;
   vertical-align: middle;
+  background: #FFFFFF;
 }
 
 table.worksheet tr.example-row td {
@@ -315,21 +537,22 @@ table.worksheet tr.example-row td {
 }
 
 table.worksheet tr.total-row td {
-  background: var(--surface-muted);
+  background: #FBF3E2;
   font-weight: 700;
-  border-top: 2px solid var(--ink-primary);
+  border-top: 1px solid var(--brand-gold);
 }
 
 .tag-illustrative {
   display: inline-block;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 7.5pt;
+  padding: 0.6mm 2.2mm;
+  border-radius: 99px;
+  border: 0.5px solid var(--brand-gold);
+  color: var(--brand-gold);
+  background: var(--surface-paper);
+  font-size: 7pt;
   font-weight: 700;
-  padding: 1px 5px;
-  border-radius: 3px;
-  border: 1px solid var(--brand-crimson);
-  color: var(--brand-crimson);
-  background: #FFFFFF;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 /* Measurable Result Signature KPI Box */
@@ -338,76 +561,96 @@ table.worksheet tr.total-row td {
   align-items: center;
   justify-content: space-between;
   gap: 5mm;
-  padding: 3.5mm 4.5mm;
-  border: 2px solid var(--brand-crimson);
-  border-radius: 6px;
-  background: #FFFFFF;
+  padding: 4mm 5mm;
+  border-radius: 8px;
+  background: linear-gradient(120deg, var(--surface-ink) 0%, #2C2226 100%);
+  border: 0.6px solid rgba(233, 217, 184, 0.4);
 }
 
 .result-label {
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 700;
-  font-size: 10pt;
+  font-size: 9.5pt;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--brand-gold-light);
 }
 
 .result-line {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12pt;
+  font-size: 12.5pt;
   font-weight: 700;
   min-width: 58mm;
-  border-bottom: 1.5px dashed var(--ink-primary);
+  border-bottom: 1.5px dashed rgba(233, 217, 184, 0.6);
   padding-bottom: 1mm;
   text-align: right;
-  color: var(--ink-secondary);
+  color: #F5EFEA;
 }
 
 /* Watch-Out Safety Box */
 .watchout-box {
-  padding: 3mm 4mm;
-  border: 1px solid #D97706;
-  border-left: 4px solid var(--status-warn-amber);
-  background: var(--status-warn-bg);
-  border-radius: 4px;
+  padding: 2.8mm 3.5mm;
+  border: 0.6px solid #E8C98F;
+  border-left: 1.4mm solid var(--status-warn-amber);
+  background: linear-gradient(90deg, var(--status-warn-bg), #FFFBEB);
+  border-radius: 0 6px 6px 0;
   font-size: 9.8pt;
 }
 
 .watchout-title {
-  font-family: "Manrope", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 800;
   color: var(--status-warn-amber);
   text-transform: uppercase;
-  font-size: 8.5pt;
-  letter-spacing: 0.05em;
-  margin-bottom: 1mm;
+  font-size: 8.2pt;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.2mm;
 }
 
 /* Care / Helpline Box */
 .care-box {
-  padding: 3mm 4mm;
-  border: 1px solid #86EFAC;
-  border-left: 4px solid var(--status-safe-green);
-  background: var(--status-safe-bg);
-  border-radius: 4px;
+  padding: 2.8mm 3.5mm;
+  border: 0.6px solid #BBE5C8;
+  border-left: 1.4mm solid var(--status-safe-green);
+  background: linear-gradient(90deg, var(--status-safe-bg), #F7FDF9);
+  border-radius: 0 6px 6px 0;
   font-size: 9.8pt;
 }
 
 .care-title {
-  font-family: "Manrope", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 800;
   color: var(--status-safe-green);
-  font-size: 9pt;
-  margin-bottom: 1mm;
+  font-size: 8.8pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1.2mm;
+}
+
+/* Covenant pull-quote */
+.covenant-quote {
+  margin: 2.5mm 0 0 0;
+  padding: 3.5mm 5mm;
+  border: none;
+  border-left: 1.6mm solid var(--brand-gold);
+  background: var(--surface-paper);
+  border-radius: 0 6px 6px 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 10.5pt;
+  font-style: italic;
+  color: var(--ink-primary);
 }
 
 /* Reflection Ruled Lines */
 .reflection-box {
-  padding: 3mm 4mm;
-  border: 1px solid var(--border-rule);
-  border-radius: 6px;
+  padding: 3.5mm 4.5mm;
+  border: 0.6px dashed var(--border-rule);
+  border-radius: 8px;
+  background: var(--surface-paper);
 }
 
 .write-line {
   height: 8.5mm;
-  border-bottom: 1px solid #B8B2BC;
+  border-bottom: 0.6px solid #C9C0C4;
 }
 
 /* Two-up utility cards */
@@ -418,20 +661,21 @@ table.worksheet tr.total-row td {
 }
 
 .stat-card {
-  border: 1px solid var(--border-rule);
-  border-radius: 6px;
-  padding: 3.5mm;
-  background: var(--surface-muted);
+  border: 0.6px solid var(--border-gold);
+  border-radius: 8px;
+  padding: 3.8mm;
+  background: var(--surface-paper);
 }
 
 .stat-big {
-  font-family: "IBM Plex Mono", monospace;
   font-size: 18pt;
   font-weight: 700;
   color: var(--brand-crimson);
 }
 
-/* Table of Contents & Quotes */
+/* ==========================================================================
+   Table of Contents
+   ========================================================================== */
 .toc-section {
   font-size: 9.2pt;
 }
@@ -439,19 +683,19 @@ table.worksheet tr.total-row td {
 .toc-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4mm 6mm;
+  gap: 5mm 7mm;
 }
 
 .toc-week-hdr {
-  font-family: "Manrope", sans-serif;
-  font-size: 9.5pt;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 9pt;
   font-weight: 800;
   color: var(--brand-crimson);
-  border-bottom: 1.5px solid var(--brand-crimson);
-  padding-bottom: 1mm;
-  margin: 2.5mm 0 1.5mm 0;
+  border-bottom: 0.8px solid var(--brand-gold);
+  padding-bottom: 1.4mm;
+  margin: 3mm 0 1.8mm 0;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
 }
 
 .toc-list {
@@ -463,9 +707,11 @@ table.worksheet tr.total-row td {
 .toc-list li {
   display: flex;
   justify-content: space-between;
-  padding: 0.7mm 0;
-  border-bottom: 1px dotted #DDD6DA;
-  font-size: 8.8pt;
+  align-items: baseline;
+  gap: 3mm;
+  padding: 1.1mm 0;
+  border-bottom: 0.5px dotted var(--border-rule);
+  font-size: 9pt;
 }
 
 .toc-list a {
@@ -473,19 +719,28 @@ table.worksheet tr.total-row td {
   text-decoration: none;
 }
 
-.covenant-quote {
-  margin: 2.5mm 0 0 0;
-  padding: 3mm 4mm;
-  border: 1.5px solid var(--brand-crimson);
-  background: var(--surface-blush);
-  border-radius: 5px;
-  font-size: 9.2pt;
+.toc-list a:hover {
+  color: var(--brand-crimson);
 }
 
+/* Week banner */
 .week-banner {
   padding: 7mm 8mm;
-  border-left: 5px solid var(--brand-crimson);
-  background: linear-gradient(90deg, #FFF2F3 0%, #FFFFFF 100%);
-  border-radius: 0 6px 6px 0;
+  border-radius: 8px;
+  border: 0.6px solid var(--border-gold);
+  background:
+    linear-gradient(90deg, var(--surface-blush), transparent 60%),
+    var(--surface-paper);
+  border-left: 1.4mm solid var(--brand-crimson);
   margin-bottom: 5mm;
+}
+
+/* Front matter H2 chapter openers get a touch more presence */
+.front-matter h2 {
+  font-size: 15pt;
+  font-weight: 600;
+  color: var(--brand-crimson-deep);
+  margin: 4mm 0 2mm 0;
+  padding-bottom: 1.2mm;
+  border-bottom: 0.5px solid var(--border-gold);
 }
