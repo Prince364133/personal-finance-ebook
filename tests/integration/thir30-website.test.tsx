@@ -64,6 +64,22 @@ describe("Standalone THIR30 Website — End-to-End API, Payment Gate, CRM & Read
   it("renders hero showcase image by default, keeps diagram tabs interactive, and resolves all 7 public images", () => {
     render(React.createElement(Thir30HomeView));
 
+    const heroSection = document.querySelector("section");
+    expect(heroSection).not.toBeNull();
+    const heroText = heroSection?.textContent ?? "";
+    expect(heroText).not.toContain("15–20 Min/Day · India ₹ Edition");
+    expect(heroText).not.toContain("93-Page A4 PDF (Saved to Device)");
+    expect(heroText).not.toContain("Try 6-Page Swipe Book");
+
+    const h1 = screen.getByRole("heading", { level: 1 });
+    const heroImg = document.querySelector(`img[src="${THIR30_SHOWCASE_IMAGES.hero.src}"]`);
+    const ctaBtn = screen.getByRole("button", { name: /Get My 30-Day Plan/i });
+    const heroDesc = screen.getByText(/30 days\. 30 actions\. One smarter repayment plan\./i);
+    expect(heroImg).not.toBeNull();
+    expect(h1.compareDocumentPosition(heroImg!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(heroImg!.compareDocumentPosition(ctaBtn) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(ctaBtn.compareDocumentPosition(heroDesc) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+
     for (const meta of Object.values(THIR30_SHOWCASE_IMAGES)) {
       const fileOnDisk = path.join(process.cwd(), "public", meta.src.replace(/^\//, ""));
       expect(fs.existsSync(fileOnDisk)).toBe(true);

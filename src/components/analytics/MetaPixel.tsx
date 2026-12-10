@@ -6,7 +6,7 @@ import { trackMetaEvent } from "@/lib/meta-pixel";
 
 /**
  * Client-side App Router navigation tracker for Meta Pixel.
- * The base snippet loads via beforeInteractive in RootLayout; this fires
+ * The base snippet loads via afterInteractive in RootLayout; this fires
  * subsequent PageView events on route changes without duplicating initial load.
  */
 export function MetaPixel() {

@@ -14,7 +14,6 @@ import {
   Shield,
   Sparkles,
   Target,
-  Volume2,
 } from "lucide-react";
 import { THIR30_OFFER } from "@/config/site";
 import {
@@ -69,54 +68,20 @@ export function Thir30HomeView() {
   return (
     <div className="pb-20 sm:pb-24">
       {/* 1. EDITORIAL BURGUNDY-CRIMSON RADIAL HERO (Matching Current Website Theme) */}
-      <section className="relative overflow-x-clip bg-[radial-gradient(ellipse_at_top,#7A1820_0%,#4B0D13_58%,#2B0609_100%)] py-10 text-[var(--color-ink-inverse)] md:py-14 lg:py-16">
+      <section className="relative overflow-x-clip bg-[radial-gradient(ellipse_at_top,#7A1820_0%,#4B0D13_58%,#2B0609_100%)] py-8 text-[var(--color-ink-inverse)] sm:py-10 md:py-12">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 top-0 h-56 bg-[radial-gradient(circle_at_center,rgba(253,226,184,0.16)_0%,transparent_70%)]"
         />
-        <Container className="relative grid items-center gap-8 md:grid-cols-12 md:gap-10 lg:gap-12">
-          <div className="flex flex-col items-center space-y-4 text-center md:col-span-6 md:items-start md:text-left">
-            <span className="font-mono inline-block rounded-[var(--radius-sm)] border border-[#FDE2B8]/35 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FDE2B8]">
-              30 Days · 30 Actions · 15–20 Min/Day · India ₹ Edition
-            </span>
-
-            <h1 className="max-w-[18ch] font-serif text-[length:var(--text-display)] font-semibold leading-[var(--leading-display)] tracking-tight text-white">
-              Your loans shouldn&apos;t{" "}
-              <span className="italic text-[#FDE2B8]">control your life.</span>
-            </h1>
-
-            <p className="max-w-[46ch] text-sm font-medium leading-relaxed text-[#FDE2B8]/90 sm:text-base">
-              30 days. 30 actions. One smarter repayment plan. Know every rupee you
-              owe, stop hidden monthly cash leaks, pick what to pay first under Indian
-              KFS rules, and walk out with a concrete 90-day repayment plan.
-            </p>
-
-            <div className="flex flex-wrap items-center justify-center gap-3 pt-1 md:justify-start">
-              <Button variant="gold" size="lg" onClick={triggerBuy}>
-                <span>Get My 30-Day Plan — ₹{THIR30_OFFER.priceInr}</span>
-                <ArrowRight className="h-4 w-4" />
-              </Button>
-              <Link
-                href="/reader"
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-[var(--radius-md)] border border-[#FDE2B8]/40 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/20"
-              >
-                <Volume2 className="h-4 w-4 text-[#FDE2B8]" />
-                <span>Try 6-Page Swipe Book</span>
-              </Link>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-2 text-xs text-[#FDE2B8]/80 md:justify-start">
-              <span>93-Page A4 PDF (Saved to Device)</span>
-              <span>•</span>
-              <span>Interactive Flipbook w/ Bottom-Sheet Calculators</span>
-              <span>•</span>
-              <span>5-Tab Excel Calculators (.xlsx)</span>
-            </div>
-          </div>
+        <Container className="relative flex flex-col items-center gap-5 text-center sm:gap-6">
+          <h1 className="max-w-[20ch] font-serif text-[length:var(--text-display)] font-semibold leading-[var(--leading-display)] tracking-tight text-white">
+            Your loans shouldn&apos;t{" "}
+            <span className="italic text-[#FDE2B8]">control your life.</span>
+          </h1>
 
           {/* Hero Showcase & Interactive Specimen Frame */}
-          <div className="mx-auto w-full max-w-[460px] rounded-[var(--radius-xl)] border border-[#FDE2B8]/30 bg-[#2B0609]/70 p-3.5 text-white shadow-2xl backdrop-blur-sm sm:p-4 md:col-span-6 lg:max-w-[480px]">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#FDE2B8]/20 pb-3">
+          <div className="mx-auto w-full max-w-[440px] rounded-[var(--radius-xl)] border border-[#FDE2B8]/30 bg-[#2B0609]/70 p-3 text-white shadow-2xl backdrop-blur-sm sm:max-w-[480px] sm:p-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#FDE2B8]/20 pb-2.5">
               <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#FDE2B8]">
                 Inside Workbook &amp; Diagrams
               </span>
@@ -183,11 +148,20 @@ export function Thir30HomeView() {
                 )}
               </div>
             )}
-
-            <p className="mt-3 text-center text-xs text-[#FDE2B8]/85">
-              After verified purchase, download the 93p PDF &amp; 5-Tab Excel kit OR swipe page-by-page with real paper sound &amp; built-in calculators.
-            </p>
           </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <Button variant="gold" size="lg" onClick={triggerBuy}>
+              <span>Get My 30-Day Plan — ₹{THIR30_OFFER.priceInr}</span>
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </div>
+
+          <p className="max-w-[54ch] text-sm font-medium leading-relaxed text-[#FDE2B8]/90 sm:text-base">
+            30 days. 30 actions. One smarter repayment plan. Know every rupee you
+            owe, stop hidden monthly cash leaks, pick what to pay first under Indian
+            KFS rules, and walk out with a concrete 90-day repayment plan.
+          </p>
         </Container>
       </section>
 

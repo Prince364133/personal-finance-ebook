@@ -65,11 +65,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       lang="en"
       className={`${newsreader.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: META_PIXEL_INIT_SNIPPET }} />
-        <noscript dangerouslySetInnerHTML={{ __html: META_PIXEL_NOSCRIPT_HTML }} />
-      </head>
       <body className="flex min-h-[100dvh] flex-col bg-[var(--color-bg-canvas)] text-[var(--color-ink-primary)] antialiased">
+        <Script
+          id="meta-pixel-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{ __html: META_PIXEL_INIT_SNIPPET }}
+        />
+        <noscript dangerouslySetInnerHTML={{ __html: META_PIXEL_NOSCRIPT_HTML }} />
         <JsonLd data={buildOrganizationSchema()} />
         <Thir30CheckoutProvider>
           <SkipToContent />
