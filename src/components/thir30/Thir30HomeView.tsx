@@ -36,9 +36,6 @@ import { trackMetaEvent } from "@/lib/meta-pixel";
 
 export function Thir30HomeView() {
   const checkout = useThir30CheckoutOptional();
-  const [heroTab, setHeroTab] = useState<"workbook" | "inventory" | "loop" | "decision">(
-    "workbook",
-  );
   const [activeWeek, setActiveWeek] = useState(1);
   const [challengeDays, setChallengeDays] = useState<number[]>([1, 2, 3]);
 
@@ -79,75 +76,18 @@ export function Thir30HomeView() {
             <span className="italic text-[#FDE2B8]">control your life.</span>
           </h1>
 
-          {/* Hero Showcase & Interactive Specimen Frame */}
-          <div className="mx-auto w-full max-w-[440px] rounded-[var(--radius-xl)] border border-[#FDE2B8]/30 bg-[#2B0609]/70 p-3 text-white shadow-2xl backdrop-blur-sm sm:max-w-[480px] sm:p-4">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#FDE2B8]/20 pb-2.5">
-              <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#FDE2B8]">
-                Inside Workbook &amp; Diagrams
-              </span>
-              <div className="flex flex-wrap gap-1.5">
-                {(
-                  [
-                    { id: "workbook", label: "Workbook" },
-                    { id: "inventory", label: "Debt Stack" },
-                    { id: "loop", label: "Loan Loop" },
-                    { id: "decision", label: "Laser Math" },
-                  ] as const
-                ).map((t) => (
-                  <button
-                    key={t.id}
-                    type="button"
-                    onClick={() => setHeroTab(t.id)}
-                    className={`rounded-[var(--radius-sm)] px-2.5 py-1 text-xs font-bold transition-colors ${
-                      heroTab === t.id
-                        ? "bg-[#FDE2B8] text-[#2B0609]"
-                        : "border border-[#FDE2B8]/30 bg-white/10 text-white hover:bg-white/20"
-                    }`}
-                  >
-                    {t.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {heroTab === "workbook" ? (
-              <div className="mt-3 overflow-hidden rounded-[var(--radius-lg)] border border-[#FDE2B8]/25 bg-[#2B0609]">
-                <Image
-                  src={THIR30_SHOWCASE_IMAGES.hero.src}
-                  alt={THIR30_SHOWCASE_IMAGES.hero.alt}
-                  width={THIR30_SHOWCASE_IMAGES.hero.width}
-                  height={THIR30_SHOWCASE_IMAGES.hero.height}
-                  unoptimized
-                  priority
-                  sizes="(max-width: 768px) 92vw, 480px"
-                  className="h-auto w-full object-cover"
-                />
-              </div>
-            ) : (
-              <div className="mt-3 overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-subtle)] bg-white p-3 text-[var(--color-ink-primary)]">
-                {heroTab === "inventory" && (
-                  <img
-                    src="/diagrams/v05-debt-stack-bars.svg"
-                    alt="THIR30 Day 02 Debt Stack separating scheduled principal and overdue arrears"
-                    className="h-auto w-full"
-                  />
-                )}
-                {heroTab === "loop" && (
-                  <img
-                    src="/diagrams/v01-loan-loop.svg"
-                    alt="5-Stage Loan Loop cycle redesigned across Days 10–13"
-                    className="h-auto w-full"
-                  />
-                )}
-                {heroTab === "decision" && (
-                  <img
-                    src="/diagrams/v15-snowball-vs-avalanche-curves.svg"
-                    alt="Snowball vs Avalanche cumulative repayment curves"
-                    className="h-auto w-full"
-                  />
-                )}
-              </div>
-            )}
+          {/* Hero Showcase Image */}
+          <div className="mx-auto w-full max-w-[440px] overflow-hidden rounded-[var(--radius-xl)] border border-[#FDE2B8]/30 bg-[#2B0609] shadow-2xl sm:max-w-[480px]">
+            <Image
+              src={THIR30_SHOWCASE_IMAGES.hero.src}
+              alt={THIR30_SHOWCASE_IMAGES.hero.alt}
+              width={THIR30_SHOWCASE_IMAGES.hero.width}
+              height={THIR30_SHOWCASE_IMAGES.hero.height}
+              unoptimized
+              priority
+              sizes="(max-width: 768px) 92vw, 480px"
+              className="h-auto w-full object-cover"
+            />
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-1">

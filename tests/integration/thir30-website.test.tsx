@@ -61,7 +61,7 @@ describe("Standalone THIR30 Website — End-to-End API, Payment Gate, CRM & Read
     expect(screen.getAllByText(/199/).length).toBeGreaterThan(0);
   });
 
-  it("renders hero showcase image by default, keeps diagram tabs interactive, and resolves all 7 public images", () => {
+  it("renders hero showcase image cleanly without hero toggles and resolves all 7 public images", () => {
     render(React.createElement(Thir30HomeView));
 
     const heroSection = document.querySelector("section");
@@ -70,6 +70,10 @@ describe("Standalone THIR30 Website — End-to-End API, Payment Gate, CRM & Read
     expect(heroText).not.toContain("15–20 Min/Day · India ₹ Edition");
     expect(heroText).not.toContain("93-Page A4 PDF (Saved to Device)");
     expect(heroText).not.toContain("Try 6-Page Swipe Book");
+    expect(screen.queryByRole("button", { name: "Workbook" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Debt Stack" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Loan Loop" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Laser Math" })).toBeNull();
 
     const h1 = screen.getByRole("heading", { level: 1 });
     const heroImg = document.querySelector(`img[src="${THIR30_SHOWCASE_IMAGES.hero.src}"]`);
@@ -87,12 +91,6 @@ describe("Standalone THIR30 Website — End-to-End API, Payment Gate, CRM & Read
       expect(rendered).not.toBeNull();
       expect(rendered?.getAttribute("alt")).toBe(meta.alt);
     }
-
-    fireEvent.click(screen.getByRole("button", { name: "Debt Stack" }));
-    expect(document.querySelector('img[src="/diagrams/v05-debt-stack-bars.svg"]')).not.toBeNull();
-
-    fireEvent.click(screen.getByRole("button", { name: "Workbook" }));
-    expect(document.querySelector(`img[src="${THIR30_SHOWCASE_IMAGES.hero.src}"]`)).not.toBeNull();
   });
 
   it("creates live 180 Pay session and strictly locks Thank-You PDF download until settled webhook", async () => {
