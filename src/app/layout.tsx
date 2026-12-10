@@ -9,6 +9,7 @@ import { Footer } from "@/components/layout/Footer";
 import { NonReaderChrome } from "@/components/layout/NonReaderChrome";
 import { Thir30CheckoutProvider } from "@/components/checkout/CheckoutProvider";
 import { MetaPixel } from "@/components/analytics/MetaPixel";
+import { ExitIntentProvider } from "@/components/exit-intent/ExitIntentProvider";
 import {
   META_PIXEL_INIT_SNIPPET,
   META_PIXEL_NOSCRIPT_HTML,
@@ -75,9 +76,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <JsonLd data={buildOrganizationSchema()} />
         <Thir30CheckoutProvider>
           <SkipToContent />
-          <NonReaderChrome>
-            <Header />
-          </NonReaderChrome>
           <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
             {children}
           </main>
@@ -85,11 +83,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Footer />
           </NonReaderChrome>
         </Thir30CheckoutProvider>
-        <Script
+        <ExitIntentProvider>
+          <Script
           src="https://pay.vaishora.com/sdk/v1/180-core-sdk.min.js"
           strategy="afterInteractive"
         />
         <MetaPixel />
+      </ExitIntentProvider>
       </body>
     </html>
   );
